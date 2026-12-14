@@ -1,0 +1,38 @@
+nohup: no se tendrá en cuenta la entrada
+# start: vie 04 dic 2026 08:25:47 CET
+# host: esplandian  cores: 100  jobs per run: 14  batch size: 50
+# align2graph_kmerprofile.py md5: 5d18eedd943506bf15c3216a74d4e55e
+# run_a2g_kmer_batched.py md5: bffe7469238a716f6e8a70dbb2f655c0
+# python: Python 3.12.10  gmap: GMAP version 2013-09-30 called with args: /scratch/software-phgv2/miniconda3/envs/align2graph_env/bin/gmap --version
+# ropebwt3: 3.8-r249  minimap2: 2.28-r1209
+# input files: 34292  run 1 wrapper pid: 694689
+# [2026-12-04 08:25:47] align2graph Pan20_proali_esplandian mem
+# [2026-12-04 08:25:47] align2graph Pan20_gmap_genoali_esplandian kmer
+# [2026-12-04 08:25:47] align2graph Pan20_gmap_genoali_esplandian none
+# [2026-12-04 08:25:47] align2graph Pan20_proali_esplandian kmer
+# [2026-12-04 08:25:47] align2graph Pan20_proali_esplandian none
+# [2026-12-04 08:45:47] Pan20_gmap_genoali_esplandian mem: # finished: 686 batches, 0 failed, 12.66h
+# [2026-12-04 08:45:47] distances Pan20_gmap_genoali_esplandian mem
+# [2026-12-04 08:46:36] summary + stats Pan20_gmap_genoali_esplandian mem
+# RESULT Pan20_gmap_genoali_esplandian mem n=557316 exact_start=97.88 exact_end=97.77
+# [2026-12-06 02:05:04] Pan20_gmap_genoali_esplandian none: # finished: 686 batches, 0 failed, 41.65h
+# [2026-12-06 02:05:04] distances Pan20_gmap_genoali_esplandian none
+# [2026-12-06 02:06:50] summary + stats Pan20_gmap_genoali_esplandian none
+# RESULT Pan20_gmap_genoali_esplandian none n=566539 exact_start=97.73 exact_end=97.59
+# [2026-12-06 03:10:03] Pan20_proali_esplandian none: # finished: 686 batches, 0 failed, 42.74h
+# [2026-12-06 03:10:03] distances Pan20_proali_esplandian none
+# [2026-12-06 03:11:28] summary + stats Pan20_proali_esplandian none
+# RESULT Pan20_proali_esplandian none n=562894 exact_start=97.74 exact_end=97.60
+# [2026-12-06 08:10:37] Pan20_gmap_genoali_esplandian kmer: # finished: 686 batches, 0 failed, 47.75h
+# [2026-12-06 08:10:37] distances Pan20_gmap_genoali_esplandian kmer
+# [2026-12-06 08:11:48] summary + stats Pan20_gmap_genoali_esplandian kmer
+# RESULT Pan20_gmap_genoali_esplandian kmer n=557513 exact_start=97.89 exact_end=97.78
+# [2026-12-06 09:36:25] Pan20_proali_esplandian mem: # finished: 686 batches, 0 failed, 49.18h
+# [2026-12-06 09:36:25] distances Pan20_proali_esplandian mem
+# [2026-12-06 09:37:26] summary + stats Pan20_proali_esplandian mem
+# RESULT Pan20_proali_esplandian mem n=553089 exact_start=97.90 exact_end=97.78
+# [2026-12-06 11:29:33] Pan20_proali_esplandian kmer: # finished: 686 batches, 0 failed, 51.06h
+# [2026-12-06 11:29:33] distances Pan20_proali_esplandian kmer
+# [2026-12-06 11:30:29] summary + stats Pan20_proali_esplandian kmer
+# RESULT Pan20_proali_esplandian kmer n=553767 exact_start=97.89 exact_end=97.79
+# end: dom 06 dic 2026 11:30:43 CET

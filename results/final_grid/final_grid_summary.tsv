@@ -1,0 +1,11 @@
+graph	minident	add_ranges	presorting	n	exact_start	exact_end	start_le_1kb	end_le_1kb	files_used	files_multimap	cpu_hours	s_per_file	failed_batches	yaml
+gmap_geno	100	gmap	none	600118	96.79	96.84	98.88	98.92	33206	1017	512	53.7	0	Pan20_gmap_genoali_esplandian
+gmap_geno	100	both	none	603061	98.03	98.02	99.25	99.29	33206	1017	621	65.2	0	Pan20_gmap_genoali_esplandian
+mmap_geno	100	both	none	597194	98.03	98.04	99.25	99.30	33198	1025	623	65.4	0	Pan20_genoali_esplandian
+gmap_pro	100	both	none	601530	98.02	98.04	99.24	99.30	33207	1016	630	66.1	0	Pan20_gmap_proali_esplandian
+mmap_pro	100	both	none	601195	98.03	98.05	99.25	99.31	33202	1021	657	68.9	0	Pan20_proali_esplandian
+gmap_geno	100	minimap	none	597724	97.85	97.87	99.21	99.27	33206	1017	442	46.4	0	Pan20_gmap_genoali_esplandian
+mmap_pro	100	minimap	none	595846	97.85	97.89	99.21	99.28	33202	1021	476	50.0	0	Pan20_proali_esplandian
+mmap_pro	100	gmap	none	598246	96.78	96.86	98.88	98.94	33202	1021	562	59.0	0	Pan20_proali_esplandian
+gmap_geno	95	both	none	502132	97.58	97.46	98.90	98.91	27156	7135	681	71.5	0	Pan20_gmap_genoali_esplandian
+mmap_pro	95	both	none	498507	97.61	97.48	98.93	98.93	27171	7120	700	73.5	0	Pan20_proali_esplandian

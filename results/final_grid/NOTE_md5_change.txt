@@ -1,0 +1,1 @@
+2026-12-05 17:52:57 align2graph_kmerprofile.py md5 5d18eedd943506bf15c3216a74d4e55e -> efea8788e0cd9616c365a6483d01d7fa: comment-only change (TODO note on the GMAP pairwise bug in align_single_range_gmap), no code change. Batches started after this time ran the new md5.

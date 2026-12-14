@@ -1,1 +1,164 @@
-# Align2graph_validation-benchmarking
+# Align2graph validation and benchmarking
+
+This repository benchmarks how accurately [align2graph](https://github.com/eead-csic-compbio/barleygraph) places barley transcripts on the **Pan20 PHGv2 pangenome graph**.
+
+- **Queries:** 34,292 pangene clusters (cDNA) present in at least 18 of the 20 Pan20 genomes.
+- **Test:** for every pangene and genome, the coordinates align2graph reports in that genome are compared with the coordinates annotated in that genome.
+
+It holds the code, configs, input list and result tables, plus documentation of the bugs found along the way:
+- [docs/METHODS.md](docs/METHODS.md): the pipeline, the metrics, the bugs and fixes, k-mer presorting and code versions.
+- [docs/DATA.md](docs/DATA.md): where the input sequences, graph and software come from. **The FASTA files are not in this repository.**
+
+## Current status (2026-12-14 11:25)
+
+The **final grid** began on 2026-12-09 at 12:54. It runs 28 configurations, all with the fixed code (`align2graph_kmerprofile.py`, md5 `70830f82…`).
+- **Graphs:** the 4 graphs at 3 identities with `--add_ranges both`; gmap_geno and mmap_pro also with `gmap` only and `minimap` only.
+- **Presorting:** the 98%/`both` runs also with k-mer presorting (`mem`, `kmer`).
+- **Progress:** 10 configurations are new and done and 6 were done earlier; 5 are running and 7 are queued. No batch has failed.
+- **ETA:** about 2026-12-18 or 19.
+
+`exact_start` / `exact_end` are the % of placements whose start or end matches the annotation exactly, and `≤1 kb` the % within 1 kb. `n` is the number of placements evaluated, one per pangene and genome, with HOR_10350 excluded. Multimap pangenes are excluded from n; see [below](#why-n-grows-with-identity).
+
+| # | graph | minident | add_ranges | presorting | status | n | exact_start | exact_end | start ≤1 kb | end ≤1 kb | multimap files | CPU h |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | gmap_geno | 100 | both | none | ✅ done | 603,061 | 98.03 | 98.02 | 99.25 | 99.29 | 1,017 | 621 |
+| 2 | mmap_pro | 100 | both | none | ✅ done | 601,195 | 98.03 | 98.05 | 99.25 | 99.31 | 1,021 | 657 |
+| 3 | gmap_pro | 100 | both | none | ✅ done | 601,530 | 98.02 | 98.04 | 99.24 | 99.30 | 1,016 | 630 |
+| 4 | mmap_geno | 100 | both | none | ✅ done | 597,194 | 98.03 | 98.04 | 99.25 | 99.30 | 1,025 | 623 |
+| 5 | gmap_geno | 100 | gmap | none | ✅ done | 600,118 | 96.79 | 96.84 | 98.88 | 98.92 | 1,017 | 512 |
+| 6 | gmap_geno | 100 | minimap | none | ✅ done | 597,724 | 97.85 | 97.87 | 99.21 | 99.27 | 1,017 | 442 |
+| 7 | mmap_pro | 100 | gmap | none | ✅ done | 598,246 | 96.78 | 96.86 | 98.88 | 98.94 | 1,021 | 562 |
+| 8 | mmap_pro | 100 | minimap | none | ✅ done | 595,846 | 97.85 | 97.89 | 99.21 | 99.28 | 1,021 | 476 |
+| 9 | gmap_geno | 95 | both | none | ✅ done | 502,132 | 97.58 | 97.46 | 98.90 | 98.91 | 7,135 | 681 |
+| 10 | mmap_pro | 95 | both | none | ✅ done | 498,507 | 97.61 | 97.48 | 98.93 | 98.93 | 7,120 | 700 |
+| 11 | gmap_pro | 95 | both | none | ⏳ running (677/686 batches) | | | | | | | |
+| 12 | mmap_geno | 95 | both | none | ⏳ running (406/686 batches) | | | | | | | |
+| 13 | gmap_geno | 95 | gmap | none | ⏳ running (544/686 batches) | | | | | | | |
+| 14 | gmap_geno | 95 | minimap | none | ⏳ running (432/686 batches) | | | | | | | |
+| 15 | mmap_pro | 95 | gmap | none | ⏳ running (141/686 batches) | | | | | | | |
+| 16 | mmap_pro | 95 | minimap | none | 🕓 queued | | | | | | | |
+| 17 | gmap_geno | 98 | both | none | ✅ done (earlier run, re-summary queued) | 566,539 | 97.73 | 97.59 | 99.01 | 99.02 | 3,398 | 580 |
+| 18 | mmap_pro | 98 | both | none | ✅ done (earlier run, re-summary queued) | 562,894 | 97.74 | 97.60 | 99.01 | 99.02 | 3,375 | 596 |
+| 19 | gmap_pro | 98 | both | none | 🕓 queued | | | | | | | |
+| 20 | mmap_geno | 98 | both | none | 🕓 queued | | | | | | | |
+| 21 | gmap_geno | 98 | gmap | none | 🕓 queued | | | | | | | |
+| 22 | gmap_geno | 98 | minimap | none | 🕓 queued | | | | | | | |
+| 23 | mmap_pro | 98 | gmap | none | 🕓 queued | | | | | | | |
+| 24 | mmap_pro | 98 | minimap | none | 🕓 queued | | | | | | | |
+| 25 | gmap_geno | 98 | both | mem | ✅ done (earlier run, re-summary queued) | 557,316 | 97.88 | 97.77 | 99.11 | 99.14 | 4,003 | 610 |
+| 26 | gmap_geno | 98 | both | kmer | ✅ done (earlier run, re-summary queued) | 557,513 | 97.89 | 97.78 | 99.12 | 99.14 | 3,998 | 666 |
+| 27 | mmap_pro | 98 | both | mem | ✅ done (earlier run, re-summary queued) | 553,089 | 97.90 | 97.78 | 99.13 | 99.14 | 4,007 | 687 |
+| 28 | mmap_pro | 98 | both | kmer | ✅ done (earlier run, re-summary queued) | 553,767 | 97.89 | 97.79 | 99.13 | 99.15 | 4,003 | 713 |
+
+Rows marked *earlier run* were computed on 2026-12-03 to 12-06 with the same fixes (padding fix, same parameters). The grid only re-summarises them.
+
+To regenerate this table, run [`scripts/make_status_table.py`](scripts/make_status_table.py) on `grid_runs.txt`, `final_grid_summary.tsv` and `health.log`. The raw files are in [`results/final_grid/`](results/final_grid).
+
+## Main findings so far
+
+1. **Fixing the code matters much more than any parameter.**
+   - With the missing 1 kb minimum padding in `get_overlap_ranges_pangenome` fixed (see [METHODS](docs/METHODS.md#bugs-found-and-fixed)):
+     - at 98%/`both`, exact matches go from 95.4 to 97.7;
+     - at 100%/`both`, they go from 83.9 to 98.0.
+   - The old 100% results were bad because of this bug, not because of the identity threshold.
+2. **The four graphs perform the same.** At 100%/`both`, `mmap_pro`, `mmap_geno`, `gmap_pro` and `gmap_geno` are within 0.03 points of each other (98.02–98.05).
+3. **`--add_ranges both` is best.** At 100%: `both` gives 98.0, `minimap` gives 97.9 and `gmap` gives 96.8, on both graphs tested. `minimap` alone is the cheapest, at about 450 CPU h against about 630.
+4. **Identity:**
+   - On this benchmark, 100% scores best, then 98%, then 95%. On the same 26,753 pangenes, exact_start is 98.07, 97.86 and 97.73.
+   - 100% also loses the fewest pangenes to multimapping: 3%, against 10% at 98% and 21% at 95%.
+   - The benchmark favours 100%, because each transcript is queried against the genome it was annotated on.
+   - At 100%, 69 pangenes get no hit at all, even against their own genome, because of GMAP artifacts such as non-canonical introns and small indels ([details](docs/METHODS.md#why-69-pangenes-have-no-hit-at-100-identity)).
+   - So 98% is likely the more robust choice for real queries.
+5. **k-mer presorting adds almost nothing** once the padding is fixed: +0.15 points against `none` at 98%, about +0.04 on common pangenes. It costs 5–20% more CPU and adds about 600 multimap pangenes.
+
+### Why n grows with identity
+
+A pangene is excluded when any of its transcripts multimaps. Lower identity accepts more paralogous hits, so more pangenes are excluded:
+
+| Graph | Identity | Multimap pangenes (excluded) | No hit | Pangenes evaluated | n | exact_start | exact_end |
+|---|---|---|---|---|---|---|---|
+| gmap_geno | 95 | 7,135 (20.8%) | 1 | 27,156 | 502,132 | 97.58 | 97.46 |
+| gmap_geno | 98 | 3,398 (9.9%) | 5 | 30,889 | 566,539 | 97.73 | 97.59 |
+| gmap_geno | 100 | 1,017 (3.0%) | 69 | 33,206 | 603,061 | 98.03 | 98.02 |
+| mmap_pro | 95 | 7,120 (20.8%) | 1 | 27,171 | 498,507 | 97.61 | 97.48 |
+| mmap_pro | 98 | 3,375 (9.8%) | 5 | 30,912 | 562,894 | 97.74 | 97.60 |
+| mmap_pro | 100 | 1,021 (3.0%) | 69 | 33,202 | 601,195 | 98.03 | 98.05 |
+
+Placements per pangene stay at about 18 at every threshold.
+
+On the pangenes common to all three thresholds, the ranking is unchanged, so it does not come from evaluating different subsets:
+
+| Graph | Common pangenes | 95% exact_start / end | 98% | 100% |
+|---|---|---|---|---|
+| gmap_geno | 26,753 | 97.73 / 97.61 | 97.86 / 97.77 | **98.07 / 98.08** |
+| mmap_pro | 26,767 | 97.73 / 97.62 | 97.87 / 97.78 | **98.07 / 98.10** |
+
+([`results/analyses/`](results/analyses))
+
+### k-mer presorting (98%, both)
+
+| Graph | Presorting | n | exact_start | exact_end | Multimap pangenes | CPU h | s per file |
+|---|---|---|---|---|---|---|---|
+| gmap_geno | none | 566,539 | 97.73 | 97.59 | 3,398 | 580 | 60.9 |
+| gmap_geno | mem | 557,316 | 97.88 | 97.77 | 4,003 | 610 | 64.0 |
+| gmap_geno | kmer | 557,513 | 97.89 | 97.78 | 3,998 | 666 | 69.9 |
+| mmap_pro | none | 562,894 | 97.74 | 97.60 | 3,375 | 596 | 62.6 |
+| mmap_pro | mem | 553,089 | 97.90 | 97.78 | 4,007 | 687 | 72.2 |
+| mmap_pro | kmer | 553,767 | 97.89 | 97.79 | 4,003 | 713 | 74.9 |
+
+([`results/presorting_98/`](results/presorting_98))
+
+## Timeline
+
+| Date (2026) | Step |
+|---|---|
+| Feb–Jun | Original benchmark: upstream `align2graph.py`, one process per pangene, 9 identity × add_ranges combinations ([`results/old_results/`](results/old_results), [`scripts/legacy/`](scripts/legacy)) |
+| Dec 3 | `align2graph_kmerprofile.py`: k-mer presorting via ropebwt3, in-memory range lookups, padding fix, AGC chunking. Batched wrapper and 200-file pilots |
+| Dec 3–6 | Full runs at 98%/`both`: {gmap_geno, mmap_pro} × {none, mem, kmer}. All 686 batches done in each, 0 failed |
+| Dec 5–9 | GMAP pairwise crash traced to empty AGC ranges (blocks past contig ends); fixed by skipping them |
+| Dec 9 | Old results moved aside. Final grid launched (28 configurations, fixed code, no presorting) |
+| Dec 14 | 10 new configurations done; analysis of multimap counts and the 69 pangenes with no hit at 100% |
+
+## Repository layout
+
+```
+align2graph/align2graph_kmerprofile.py   modified align2graph used for every run here
+                                         (k-mer presorting, padding fix, empty-range fix)
+configs/                                 the 4 Pan20 graph YAMLs (local paths on esplandian)
+data/filtered_18of20_cdna.list           the 34,292 input pangene files (paths only, no FASTAs; see docs/DATA.md)
+data/flowering_genes.MorexV3.expanded.tsv  flowering-gene set used in early tests
+scripts/
+  run_final_grid.sh                      driver of the final grid (5 runs in parallel, health log)
+  run_final_one.sh                       one configuration: align2graph -> distances -> summary -> stats
+  run_a2g_kmer_batched.py                batched align2graph wrapper (50 files per call, resumable)
+  run_full_kmer_presorting*.sh           drivers of the Dec 3–6 98% presorting runs
+  run_process_distances_supernew.sh      .log -> .distance (runs ali2graph_ranges_process_distance_panbart.py)
+  summarize_annotation_vs_log_distances.py   distances -> anno_vs_a2m(.multmap).tsv
+  stats_tsv_report.py                    anno_vs_a2m.tsv -> exact / ≤1 kb statistics
+  make_status_table.py                   builds the status table above
+  legacy/                                scripts and HOWTOs of the original benchmark
+results/
+  final_grid/                            final_grid_summary.tsv, run list, driver log, health log
+  presorting_98/                         98% none/mem/kmer runs: summary and driver logs
+  analyses/                              identity on common pangenes, pangene accounting, no-hit list
+  old_results/                           pre-fix benchmark table and frontier plot (kept for comparison)
+docs/                                    METHODS.md, DATA.md
+```
+
+## Reproducing
+
+1. **Get the inputs.** Get the pangene FASTAs and the Pan20 graph files ([DATA.md](docs/DATA.md)), and edit the paths in `configs/*.yaml` and in the scripts.
+2. **Set up the environment.** Create the `align2graph_env` conda environment with GMAP 2013-09-30, minimap2, AGC, ropebwt3 and Python 3 (pandas, numpy, tqdm). Copy `align2graph_kmerprofile.py` into a barleygraph checkout.
+3. **Run one configuration:**
+
+   ```bash
+   bash scripts/run_final_one.sh configs/Pan20_gmap_genoali_esplandian.yaml 98 both none 14
+   ```
+
+4. **Run the whole grid**, with the run list in `results/final_grid/grid_runs.txt`:
+
+   ```bash
+   nohup bash scripts/run_final_grid.sh > final_results/logs/run_final_grid.log 2>&1 &
+   ```
+
+The scripts expect to be run from the `align2graph_validation` working folder. `run_process_distances_supernew.sh` looks for `ali2graph_ranges_process_distance_panbart.py` one level up, and the distance script reads a PanBaRT–HORVU mapping table from a local path.

@@ -1,0 +1,8 @@
+# start: jue 03 dic 2026 20:03:18 CET
+# host: esplandian  cores: 100  jobs: 70  batch size: 50
+# align2graph_kmerprofile.py md5: 5d18eedd943506bf15c3216a74d4e55e
+# barleygraph git: ac93aee 2026-09-23
+# python: Python 3.12.10  gmap: GMAP version 2013-09-30 called with args: /scratch/software-phgv2/miniconda3/envs/align2graph_env/bin/gmap --version
+# ropebwt3: 3.8-r249  minimap2: 2.28-r1209
+# input files: 34292
+# [2026-12-03 20:03:18] align2graph Pan20_gmap_genoali_esplandian mem

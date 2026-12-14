@@ -1,0 +1,44 @@
+# start: mié 09 dic 2026 12:54:33 CET
+# host: esplandian  cores: 100  parallel runs: 5 x 14 jobs, batch size 50
+# align2graph_kmerprofile.py md5: 70830f82d14b3d1a8e08704fad056520
+# run_a2g_kmer_batched.py md5: bffe7469238a716f6e8a70dbb2f655c0
+# run_final_one.sh md5: 0e80cce8126def4a2428aefad3ff640a
+# python: Python 3.12.10  gmap: GMAP version 2013-09-30 called with args: /scratch/software-phgv2/miniconda3/envs/align2graph_env/bin/gmap --version
+# minimap2: 2.28-r1209  agc: 
+# input files: 34292
+# runs: 28
+# [2026-12-09 12:54:33] start gmap_geno 100 both none
+# [2026-12-09 12:54:33] start mmap_pro 100 both none
+# [2026-12-09 12:54:33] start gmap_pro 100 both none
+# [2026-12-09 12:54:33] start mmap_geno 100 both none
+# [2026-12-09 12:54:33] start gmap_geno 100 gmap none
+# [2026-12-11 01:37:13] align2graph gmap_geno 100 gmap none: # finished: 686 batches, 0 failed, 36.71h
+# [2026-12-11 01:39:11] RESULT gmap_geno 100 gmap none n=600118 exact_start=96.79 exact_end=96.84 failed_batches=0
+# [2026-12-11 01:39:11] start gmap_geno 100 minimap none
+# [2026-12-11 09:29:54] align2graph gmap_geno 100 both none: # finished: 686 batches, 0 failed, 44.59h
+# [2026-12-11 09:31:39] RESULT gmap_geno 100 both none n=603061 exact_start=98.03 exact_end=98.02 failed_batches=0
+# [2026-12-11 09:31:39] start mmap_pro 100 gmap none
+# [2026-12-11 09:38:26] align2graph mmap_geno 100 both none: # finished: 686 batches, 0 failed, 44.73h
+# [2026-12-11 09:40:26] RESULT mmap_geno 100 both none n=597194 exact_start=98.03 exact_end=98.04 failed_batches=0
+# [2026-12-11 09:40:26] start mmap_pro 100 minimap none
+# [2026-12-11 10:04:38] align2graph gmap_pro 100 both none: # finished: 686 batches, 0 failed, 45.17h
+# [2026-12-11 10:06:40] RESULT gmap_pro 100 both none n=601530 exact_start=98.02 exact_end=98.04 failed_batches=0
+# [2026-12-11 10:06:40] start gmap_geno 95 both none
+# [2026-12-11 11:58:05] align2graph mmap_pro 100 both none: # finished: 686 batches, 0 failed, 47.06h
+# [2026-12-11 12:00:23] RESULT mmap_pro 100 both none n=601195 exact_start=98.03 exact_end=98.05 failed_batches=0
+# [2026-12-11 12:00:23] start mmap_pro 95 both none
+# [2026-12-12 09:20:26] align2graph gmap_geno 100 minimap none: # finished: 686 batches, 0 failed, 31.69h
+# [2026-12-12 09:22:43] RESULT gmap_geno 100 minimap none n=597724 exact_start=97.85 exact_end=97.87 failed_batches=0
+# [2026-12-12 09:22:43] start gmap_pro 95 both none
+# [2026-12-12 19:48:48] align2graph mmap_pro 100 minimap none: # finished: 686 batches, 0 failed, 34.14h
+# [2026-12-12 19:50:58] RESULT mmap_pro 100 minimap none n=595846 exact_start=97.85 exact_end=97.89 failed_batches=0
+# [2026-12-12 19:50:58] start mmap_geno 95 both none
+# [2026-12-13 01:46:26] align2graph mmap_pro 100 gmap none: # finished: 686 batches, 0 failed, 40.25h
+# [2026-12-13 01:48:34] RESULT mmap_pro 100 gmap none n=598246 exact_start=96.78 exact_end=96.86 failed_batches=0
+# [2026-12-13 01:48:34] start gmap_geno 95 gmap none
+# [2026-12-13 10:57:58] align2graph gmap_geno 95 both none: # finished: 686 batches, 0 failed, 48.86h
+# [2026-12-13 11:00:08] RESULT gmap_geno 95 both none n=502132 exact_start=97.58 exact_end=97.46 failed_batches=0
+# [2026-12-13 11:00:08] start gmap_geno 95 minimap none
+# [2026-12-13 14:12:23] align2graph mmap_pro 95 both none: # finished: 686 batches, 0 failed, 50.20h
+# [2026-12-13 14:14:36] RESULT mmap_pro 95 both none n=498507 exact_start=97.61 exact_end=97.48 failed_batches=0
+# [2026-12-13 14:14:36] start mmap_pro 95 gmap none
