@@ -1,0 +1,24 @@
+# Changelog: align2graph.py (upstream, barleygraph aa71bff) → align2graph.py v2
+
+- New option `--kmer-presorting`: before GMAP, each query is looked up in the ropebwt3 index of the graph haplotypes, and genomes are scanned in order of shared k-mers for that query instead of by number of ranges.
+- New options `--kmer_mode` (kmer or mem), `--kmer_step`, `--kmer_max_hits` and `--ropebwt3_exe` to control the k-mer presorting.
+- The ropebwt3 index is read from the graph YAML (`ropebwt_fmd`, `ropebwt_len` or `ropebwt_ssa`); one key is enough, the other index files are found by changing the extension.
+- With presorting, matches in a non-reference genome get exact reference coordinates by aligning the query to the reference haplotype of the range with minimap2. If `--add_ranges` already aligned it to the reference, that hit is reused. New option `--no_ref_refine` turns this off.
+- New option `--max_paths` (default 5): maximum GMAP alignments per query and genome (`gmap -n`). Before, GMAP's default of 5 was used without being set.
+- A warning is printed when a query reaches `--max_paths` matches in a genome, since more copies may exist.
+- Every GMAP match of a query is now reported in its own row, with its own coordinates and graph ranges. Before, only the first in-graph match was printed, although all of them were computed. In-graph rows come first, best match first, so the first row is the one printed before.
+- Minimum padding of 1 kb added when cutting ranges for matches in non-reference genomes. Before, only 5% of the block length was used, which clipped queries longer than short blocks.
+- agc ranges that come back empty (blocks beyond the end of an assembly) are skipped instead of being sent to GMAP, which aborted on them.
+- agc is called on chunks of 500 ranges, to avoid "Argument list too long" with very repetitive queries.
+- `--tmp_path` is now used for the temporary files of each range alignment; before they were written to /tmp.
+- The ranges of reference matches are sorted, so the order of `graph_ranges` is the same between runs.
+- `--force_ranges` now works per query: a genome is searched again only if it was not searched for that query and is not in that query's graph ranges. Before, the genomes of all queries were pooled.
+- A warning is printed when a `.h.bed` file is missing or bedtools fails on it, instead of silently treating the match as out of graph.
+- `grep` and `bedtools intersect` results are cached (`functools.lru_cache`), so repeated lookups with the same arguments run only once. Cache size is set by `CACHE_SIZE` (unlimited by default).
+- `grep` runs with `-F` (fixed string).
+- FASTA input and agc output are parsed by collecting lines and joining them once, instead of repeated string concatenation, which was very slow for long sequences.
+- `get_overlap_ranges_reference` and `get_overlap_ranges_pangenome` are merged into one function, `get_overlap_ranges`, with two helpers: `hapID_genomes` and `padded_agc_ranges`.
+- `run_gmap_genomes` accepts a genome order per query and also returns the genomes searched for each query.
+- Unused parameters and variables removed (`all_graph_matches`, `best_keys`, `keys`, `graph_keys`).
+- Header line `# ranked pangenome genomes` renamed to `# genomes ranked by ranges`, noting when k-mer presorting is on. New header lines: `# max_paths`, `# kmer_presorting`, `# ropebwt3` and `# ref_refine`.
+- The k-mer profile, genome order and timing of each query are printed only with `--verb`.
