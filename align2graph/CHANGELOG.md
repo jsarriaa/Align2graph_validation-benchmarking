@@ -11,7 +11,7 @@
 - agc ranges that come back empty (blocks beyond the end of an assembly) are skipped instead of being sent to GMAP, which aborted on them.
 - agc is called on chunks of 500 ranges, to avoid "Argument list too long" with very repetitive queries.
 - `--tmp_path` is now used for the temporary files of each range alignment; before they were written to /tmp.
-- The ranges of reference matches are sorted, so the order of `graph_ranges` is the same between runs.
+- The ranges of reference matches are sorted, so the order of `graph_ranges` is the same between runs (the sorting of add_ranges column is kept, even if kmer_presorting is diferent between sequences of the same fasta query).
 - `--force_ranges` now works per query: a genome is searched again only if it was not searched for that query and is not in that query's graph ranges. Before, the genomes of all queries were pooled.
 - A warning is printed when a `.h.bed` file is missing or bedtools fails on it, instead of silently treating the match as out of graph.
 - `grep` and `bedtools intersect` results are cached (`functools.lru_cache`), so repeated lookups with the same arguments run only once. Cache size is set by `CACHE_SIZE` (unlimited by default).
