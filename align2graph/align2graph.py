@@ -12,21 +12,6 @@
 # Copyright [2024-26] Estacion Experimental de Aula Dei-CSIC
 
 # %%
-import argparse
-import functools
-import os
-import re
-import shutil
-import subprocess
-import sys
-import tempfile
-import time
-import uuid
-from pathlib import Path
-
-import yaml
-
-from version import __version__, __versiondate__
 
 # ==========================================================
 # GLOBAL VARIABLES
@@ -633,6 +618,7 @@ def filter_nested_agc_ranges(agc_ranges):
 # has_graph_overlap during GMAP and get_overlap_ranges_* later). Results are cached with
 # functools.lru_cache: repeated commands run once. CACHE_SIZE is the maximum number of results
 # kept (least recently used are dropped first); None means no limit.
+import functools
 
 # The number of cached results (None is no limit):
 CACHE_SIZE = None
@@ -1930,4 +1916,19 @@ def process_sequences_serial(args):
 
 # %%
 if __name__ == "__main__":
+
+    import argparse
+    import subprocess
+    import os
+    from pathlib import Path
+    import sys
+    import re
+    import tempfile
+    import uuid
+    import time
+    import yaml
+    import shutil
+    from version import __version__ , __versiondate__
+
+    start_time = time.time()
     main()
