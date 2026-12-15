@@ -42,3 +42,24 @@
 # [2026-12-13 14:12:23] align2graph mmap_pro 95 both none: # finished: 686 batches, 0 failed, 50.20h
 # [2026-12-13 14:14:36] RESULT mmap_pro 95 both none n=498507 exact_start=97.61 exact_end=97.48 failed_batches=0
 # [2026-12-13 14:14:36] start mmap_pro 95 gmap none
+# [2026-12-14 11:42:35] align2graph gmap_pro 95 both none: # finished: 686 batches, 0 failed, 50.33h
+# [2026-12-14 11:44:47] RESULT gmap_pro 95 both none n=499677 exact_start=97.57 exact_end=97.45 failed_batches=0
+# [2026-12-14 11:44:47] start mmap_pro 95 minimap none
+# [2026-12-14 14:56:31] align2graph gmap_geno 95 gmap none: # finished: 686 batches, 0 failed, 37.13h
+# [2026-12-14 14:58:37] RESULT gmap_geno 95 gmap none n=502085 exact_start=96.23 exact_end=96.18 failed_batches=0
+# [2026-12-14 14:58:37] start gmap_geno 98 both none
+# [2026-12-14 14:58:38] align2graph gmap_geno 98 both none: # finished: 0 batches, 0 failed, 0.00h
+# [2026-12-14 14:59:48] RESULT gmap_geno 98 both none n=566539 exact_start=97.73 exact_end=97.59 failed_batches=0
+# [2026-12-14 14:59:48] start mmap_pro 98 both none
+# [2026-12-14 14:59:48] align2graph mmap_pro 98 both none: # finished: 0 batches, 0 failed, 0.00h
+# [2026-12-14 15:00:59] RESULT mmap_pro 98 both none n=562894 exact_start=97.74 exact_end=97.60 failed_batches=0
+# [2026-12-14 15:00:59] start gmap_pro 98 both none
+# [2026-12-14 16:00:34] align2graph gmap_geno 95 minimap none: # finished: 686 batches, 0 failed, 29.01h
+# [2026-12-14 16:02:46] RESULT gmap_geno 95 minimap none n=501958 exact_start=97.38 exact_end=97.33 failed_batches=0
+# [2026-12-14 16:02:46] start mmap_geno 98 both none
+# [2026-12-14 21:02:32] align2graph mmap_geno 95 both none: # finished: 686 batches, 0 failed, 49.19h
+# [2026-12-14 21:04:50] RESULT mmap_geno 95 both none n=497170 exact_start=97.60 exact_end=97.47 failed_batches=0
+# [2026-12-14 21:04:50] start gmap_geno 98 gmap none
+# [2026-12-15 04:14:02] align2graph mmap_pro 95 gmap none: # finished: 686 batches, 0 failed, 37.99h
+# [2026-12-15 04:16:19] RESULT mmap_pro 95 gmap none n=498462 exact_start=96.25 exact_end=96.20 failed_batches=0
+# [2026-12-15 04:16:19] start gmap_geno 98 minimap none

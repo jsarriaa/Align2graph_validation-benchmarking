@@ -9,13 +9,13 @@ It holds the code, configs, input list and result tables, plus documentation of 
 - [docs/METHODS.md](docs/METHODS.md): the pipeline, the metrics, the bugs and fixes, k-mer presorting and code versions.
 - [docs/DATA.md](docs/DATA.md): where the input sequences, graph and software come from. **The FASTA files are not in this repository.**
 
-## Current status (2026-12-14 11:25)
+## Current status (2026-12-15 08:26)
 
 The **final grid** began on 2026-12-09 at 12:54. It runs 28 configurations, all with the fixed code (`align2graph_kmerprofile.py`, md5 `70830f82…`).
 - **Graphs:** the 4 graphs at 3 identities with `--add_ranges both`; gmap_geno and mmap_pro also with `gmap` only and `minimap` only.
 - **Presorting:** the 98%/`both` runs also with k-mer presorting (`mem`, `kmer`).
-- **Progress:** 10 configurations are new and done and 6 were done earlier; 5 are running and 7 are queued. No batch has failed.
-- **ETA:** about 2026-12-18 or 19.
+- **Progress:** 17 configurations are done: 15 new, plus the two 98%/`both`/`none` runs from earlier, now re-summarised. The 4 presorting runs were also done earlier and only await re-summary. 5 are running and 2 are queued. No batch has failed and no run has raised a Python error.
+- **ETA:** about the evening of 2026-12-17. Batches run longest first, so the batch counts below rise faster near the end of each run.
 
 `exact_start` / `exact_end` are the % of placements whose start or end matches the annotation exactly, and `≤1 kb` the % within 1 kb. `n` is the number of placements evaluated, one per pangene and genome, with HOR_10350 excluded. Multimap pangenes are excluded from n; see [below](#why-n-grows-with-identity).
 
@@ -31,18 +31,18 @@ The **final grid** began on 2026-12-09 at 12:54. It runs 28 configurations, all 
 | 8 | mmap_pro | 100 | minimap | none | ✅ done | 595,846 | 97.85 | 97.89 | 99.21 | 99.28 | 1,021 | 476 |
 | 9 | gmap_geno | 95 | both | none | ✅ done | 502,132 | 97.58 | 97.46 | 98.90 | 98.91 | 7,135 | 681 |
 | 10 | mmap_pro | 95 | both | none | ✅ done | 498,507 | 97.61 | 97.48 | 98.93 | 98.93 | 7,120 | 700 |
-| 11 | gmap_pro | 95 | both | none | ⏳ running (677/686 batches) | | | | | | | |
-| 12 | mmap_geno | 95 | both | none | ⏳ running (406/686 batches) | | | | | | | |
-| 13 | gmap_geno | 95 | gmap | none | ⏳ running (544/686 batches) | | | | | | | |
-| 14 | gmap_geno | 95 | minimap | none | ⏳ running (432/686 batches) | | | | | | | |
-| 15 | mmap_pro | 95 | gmap | none | ⏳ running (141/686 batches) | | | | | | | |
-| 16 | mmap_pro | 95 | minimap | none | 🕓 queued | | | | | | | |
-| 17 | gmap_geno | 98 | both | none | ✅ done (earlier run, re-summary queued) | 566,539 | 97.73 | 97.59 | 99.01 | 99.02 | 3,398 | 580 |
-| 18 | mmap_pro | 98 | both | none | ✅ done (earlier run, re-summary queued) | 562,894 | 97.74 | 97.60 | 99.01 | 99.02 | 3,375 | 596 |
-| 19 | gmap_pro | 98 | both | none | 🕓 queued | | | | | | | |
-| 20 | mmap_geno | 98 | both | none | 🕓 queued | | | | | | | |
-| 21 | gmap_geno | 98 | gmap | none | 🕓 queued | | | | | | | |
-| 22 | gmap_geno | 98 | minimap | none | 🕓 queued | | | | | | | |
+| 11 | gmap_pro | 95 | both | none | ✅ done | 499,677 | 97.57 | 97.45 | 98.89 | 98.90 | 7,132 | 702 |
+| 12 | mmap_geno | 95 | both | none | ✅ done | 497,170 | 97.60 | 97.47 | 98.91 | 98.92 | 7,121 | 686 |
+| 13 | gmap_geno | 95 | gmap | none | ✅ done | 502,085 | 96.23 | 96.18 | 98.60 | 98.65 | 7,135 | 517 |
+| 14 | gmap_geno | 95 | minimap | none | ✅ done | 501,958 | 97.38 | 97.33 | 98.88 | 98.89 | 7,135 | 404 |
+| 15 | mmap_pro | 95 | gmap | none | ✅ done | 498,462 | 96.25 | 96.20 | 98.62 | 98.67 | 7,120 | 530 |
+| 16 | mmap_pro | 95 | minimap | none | ⏳ running (237/686 batches) | | | | | | | |
+| 17 | gmap_geno | 98 | both | none | ✅ done | 566,539 | 97.73 | 97.59 | 99.01 | 99.02 | 3,398 | 580 |
+| 18 | mmap_pro | 98 | both | none | ✅ done | 562,894 | 97.74 | 97.60 | 99.01 | 99.02 | 3,375 | 596 |
+| 19 | gmap_pro | 98 | both | none | ⏳ running (105/686 batches) | | | | | | | |
+| 20 | mmap_geno | 98 | both | none | ⏳ running (100/686 batches) | | | | | | | |
+| 21 | gmap_geno | 98 | gmap | none | ⏳ running (75/686 batches) | | | | | | | |
+| 22 | gmap_geno | 98 | minimap | none | ⏳ running (16/686 batches) | | | | | | | |
 | 23 | mmap_pro | 98 | gmap | none | 🕓 queued | | | | | | | |
 | 24 | mmap_pro | 98 | minimap | none | 🕓 queued | | | | | | | |
 | 25 | gmap_geno | 98 | both | mem | ✅ done (earlier run, re-summary queued) | 557,316 | 97.88 | 97.77 | 99.11 | 99.14 | 4,003 | 610 |
@@ -61,8 +61,8 @@ To regenerate this table, run [`scripts/make_status_table.py`](scripts/make_stat
      - at 98%/`both`, exact matches go from 95.4 to 97.7;
      - at 100%/`both`, they go from 83.9 to 98.0.
    - The old 100% results were bad because of this bug, not because of the identity threshold.
-2. **The four graphs perform the same.** At 100%/`both`, `mmap_pro`, `mmap_geno`, `gmap_pro` and `gmap_geno` are within 0.03 points of each other (98.02–98.05).
-3. **`--add_ranges both` is best.** At 100%: `both` gives 98.0, `minimap` gives 97.9 and `gmap` gives 96.8, on both graphs tested. `minimap` alone is the cheapest, at about 450 CPU h against about 630.
+2. **The four graphs perform the same.** `mmap_pro`, `mmap_geno`, `gmap_pro` and `gmap_geno` are within 0.03 points of each other at 100%/`both` (98.02–98.03 exact_start) and within 0.04 at 95%/`both` (97.57–97.61).
+3. **`--add_ranges both` is best.** At 100%: `both` gives 98.0, `minimap` gives 97.9 and `gmap` gives 96.8, on both graphs tested. At 95%: `both` gives 97.6, `minimap` 97.4 (gmap_geno only so far) and `gmap` 96.2. `minimap` alone is the cheapest, at about 400–480 CPU h against about 620–700.
 4. **Identity:**
    - On this benchmark, 100% scores best, then 98%, then 95%. On the same 26,753 pangenes, exact_start is 98.07, 97.86 and 97.73.
    - 100% also loses the fewest pangenes to multimapping: 3%, against 10% at 98% and 21% at 95%.
@@ -118,6 +118,7 @@ On the pangenes common to all three thresholds, the ranking is unchanged, so it 
 | Dec 5–9 | GMAP pairwise crash traced to empty AGC ranges (blocks past contig ends); fixed by skipping them |
 | Dec 9 | Old results moved aside. Final grid launched (28 configurations, fixed code, no presorting) |
 | Dec 14 | 10 new configurations done; analysis of multimap counts and the 69 pangenes with no hit at 100% |
+| Dec 15 | 15 new configurations done (all 95% runs except `mmap_pro`/`minimap`); 98%/`both`/`none` runs re-summarised |
 
 ## Repository layout
 
