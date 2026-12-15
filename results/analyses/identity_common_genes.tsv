@@ -1,0 +1,7 @@
+graph	minident	add_ranges	common_pangenes	n	exact_start	exact_end	start_le_1kb	end_le_1kb
+gmap_geno	95	both	26753	495033	97.73	97.61	99.02	99.03
+gmap_geno	98	both	26753	495267	97.86	97.77	99.15	99.18
+gmap_geno	100	both	26753	494478	98.07	98.08	99.30	99.35
+mmap_pro	95	both	26767	491537	97.73	97.62	99.03	99.04
+mmap_pro	98	both	26767	492036	97.87	97.78	99.16	99.19
+mmap_pro	100	both	26767	493208	98.07	98.10	99.30	99.36

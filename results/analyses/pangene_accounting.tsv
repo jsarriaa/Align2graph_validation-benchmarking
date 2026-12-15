@@ -1,0 +1,7 @@
+graph	minident	add_ranges	pangenes_total	multimap_excluded	no_hit	pangenes_evaluated	n_placements	placements_per_pangene	exact_start	exact_end
+gmap_geno	95	both	34292	7135	1	27156	502132	18.5	97.58	97.46
+gmap_geno	98	both	34292	3398	5	30889	566539	18.3	97.73	97.59
+gmap_geno	100	both	34292	1017	69	33206	603061	18.2	98.03	98.02
+mmap_pro	95	both	34292	7120	1	27171	498507	18.3	97.61	97.48
+mmap_pro	98	both	34292	3375	5	30912	562894	18.2	97.74	97.60
+mmap_pro	100	both	34292	1021	69	33202	601195	18.1	98.03	98.05

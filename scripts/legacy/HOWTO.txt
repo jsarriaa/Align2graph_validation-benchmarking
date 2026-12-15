@@ -1,0 +1,170 @@
+# Mapping PanBart
+# --- PREPARATION ---
+wget https://ics.hutton.ac.uk/panbart20/downloads/PanBaRT20_renamed.gff3.gz
+zcat PanBaRT20_renamed.gff3.gz | grep transcript > PanBaRT20_filtred.gff3
+ln -s /agave/compbio/references/barley/panbart/panbart20.HORVU.tsv .
+ln -s /genoma/nfs/PHG_barleymap/PanBaRT20_renamed.1.fasta
+###
+python3 extract_pan_horvu.py
+Loading mapping from panbart20.HORVU.tsv...
+Loaded 28935 mapping entries.
+Processing FASTA: /genoma/nfs/PHG_barleymap/PanBaRT20_renamed.1.fasta
+
+--- Processing Complete ---
+Sequences Found & Renamed: 28935
+Sequences Skipped:         50645
+Output File Created:       PanBaRT20_HORVU_only.fasta
+###
+
+# Mapping
+conda activate align2graph_env
+
+nohup python3 parallel_align2graph.py --input /scratch/PHG_barleymap/align2graph_validation/PanBaRT20_HORVU_only.fasta --chunks 10 --tool minimap2 --output /scratch/PHG_barleymap/align2graph_validation/PanBaRT20_HORVU_Pan20_minimap2.a2g.gff --script /scratch/PHG_barleymap/align2graph.py --config /scratch/PHG_barleymap/Pan20_esplandian.yaml --cores_per_job 8 &
+
+nohup python3 parallel_align2graph.py --input /scratch/PHG_barleymap/align2graph_validation/PanBaRT20_HORVU_only.fasta --chunks 10 --tool gmap --output /scratch/PHG_barleymap/align2graph_validation/PanBaRT20_HORVU_Pan20_gmap.a2g.gff --script /scratch/PHG_barleymap/align2graph.py --config /scratch/PHG_barleymap/Pan20_esplandian.yaml --cores_per_job 8 &
+
+nohup python ../ali2graph_ranges_process_distance.py --Pan20 PanBaRT20_HORVU_Pan20_minimap2.a2g.gff > PanBaRT20_HORVU_Pan20_minimap2.distance.tsv 2>&1 &
+nohup python ../ali2graph_ranges_process_distance.py --Pan20 PanBaRT20_HORVU_Pan20_gmap.a2g.gff > PanBaRT20_HORVU_Pan20_gmap.distance.tsv 2>&1 &
+
+# To plot:
+python plot_variants.py --out PanBaRT20_HORVU_Pan20_minimap2.distance_INCOMPLETE_HOR10350less --threshold 20000000 PanBaRT20_HORVU_Pan20_minimap2.distance_INCOMPLETE_HOR10350less.tsv --heat-linear --absolute
+# Note HOR_10350 is not same assembly as pangenes.
+
+# =======================================================================================================================================================================
+
+# Mapping other HORs
+# HOR_13942
+awk -F"\t" 'BEGIN{OFS="\t"} $3=="gene" {match($9, /ID=([^;]+)/, arr); print $1, $4-1, $5, arr[1], ".", $7}' HOR_13942.gff > HOR_13942_genes.bed
+bedtools getfasta -fi /scratch/PHG_barleymap/Pan20/data/prepare_assemplbies/HOR_13942.fa -bed HOR_13942_genes.bed -s -name -fo HOR_13942_genes.fasta
+# It actually skips all is not in chrs
+
+# =======================================================================================================================================================================
+
+# All pangenes at once:
+
+cp /genoma/nfs/pangenes/barley22_BPGv2/barley22_BPGv2_pangenes/MorexV3_highrep_0taxa_2neigh_algMmap_split_/pangene_matrix_genes.tab /scratch/PHG_barleymap/align2graph_validation/pangene_matrix_genes.tsv
+
+head -n1 pangene_matrix_genes.tsv > pangenes_list.tsv
+# And split the line by the chromosomes
+
+nohup python3 process_pangenes_align2graph.py --input pangenes_list.tsv --output-dir pangenome_a2g/ --graph-yaml /scratch/PHG_barleymap/Pan20_esplandian.yaml --aligner gmap --threads 8 > process_pangenes.log 2>&1 &
+
+# All chromosomes processed
+# Total: 145943 genes processed, 447 failed
+
+nohup python3 process_pangenes_align2graph.py --input pangenes_list.tsv --output-dir pangenome_a2g/100/ --graph-yaml /scratch/PHG_barleymap/Pan20_esplandian.yaml --aligner gmap --threads 8 --minident 100 -- mincover 100 > process_pangenes_100.log 2>&1 &
+
+
+# Then next step should be calculate distances (will take soooooooo long)
+
+# For the default a2g values (gmap addranges)
+
+for file in pangenome_a2g/pangenes_chr:*_gmap.a2g.gff; do
+    # Define output filename by replacing extension
+    outfile="${file%.a2g.gff}.distance.tsv"
+    
+    echo "Starting: $file -> $outfile"
+    
+    # Run in background
+    nohup python3 -u ali2graph_ranges_process_distance.py \
+        --Pan20 \
+        "$file" > "$outfile" 2>&1 &
+done
+
+####################
+####################
+
+# It was too confusing to analyze... so we are trying from a different way:
+nohup python3 run_batch_align2graph.py --input_dir /genoma/nfs/pangenes/barley22_BPGv2/barley22_BPGv2_pangenes/MorexV3_highrep_0taxa_2neigh_algMmap_split_/MorexV3/ --script_path /scratch/PHG_barleymap/align2graph.py --graph_yaml /scratch/PHG_barleymap/Pan20_esplandian.yaml --parallel_jobs 20 --cores_per_job 1 --output_dir pangenes/98/minimap2/ --add_ranges minimap2 --minident 98 --mincover 95 > pangenes/98/minimap2/run_batch_align2graph.log 2>&1 &
+
+nohup python3 run_batch_align2graph.py --input_dir /genoma/nfs/pangenes/barley22_BPGv2/barley22_BPGv2_pangenes/MorexV3_highrep_0taxa_2neigh_algMmap_split_/MorexV3/ --script_path /scratch/PHG_barleymap/align2graph.py --graph_yaml /scratch/PHG_barleymap/Pan20_esplandian.yaml --parallel_jobs 20 --cores_per_job 1 --output_dir pangenes/100/minimap2/ --add_ranges minimap2 --minident 100 --mincover 100 > pangenes/100/minimap2/run_batch_align2graph.log 2>&1 &
+
+nohup python3 run_batch_align2graph.py --input_dir /genoma/nfs/pangenes/barley22_BPGv2/barley22_BPGv2_pangenes/MorexV3_highrep_0taxa_2neigh_algMmap_split_/MorexV3/ --script_path /scratch/PHG_barleymap/align2graph.py --graph_yaml /scratch/PHG_barleymap/Pan20_esplandian.yaml --parallel_jobs 20 --cores_per_job 1 --output_dir pangenes/100/gmap/ --add_ranges gmap --minident 100 --mincover 100 > pangenes/100/gmap/run_batch_align2graph.log 2>&1 &
+
+nohup python3 run_batch_align2graph.py --input_dir /genoma/nfs/pangenes/barley22_BPGv2/barley22_BPGv2_pangenes/MorexV3_highrep_0taxa_2neigh_algMmap_split_/MorexV3/ --script_path /scratch/PHG_barleymap/align2graph.py --graph_yaml /scratch/PHG_barleymap/Pan20_esplandian.yaml --parallel_jobs 20 --cores_per_job 1 --output_dir pangenes/98/gmap/ --add_ranges gmap --minident 98 --mincover 95 > pangenes/98/gmap/run_batch_align2graph.log 2>&1 &
+
+
+# Stoped due missing of B14 genome. Run it again once updated files
+# Check 10350 ENA accesion I'm using. Is it v1?
+
+cat /genoma/nfs/pangenes/barley/SOURCE.txt  | grep "10350"
+https://webblast.ipk-gatersleben.de/downloads/barley_pangenome/HOR_10350/HOR10350_pseudomolecules_v1.fasta.gz
+https://webblast.ipk-gatersleben.de/downloads/barley_pangenome/HOR_10350/HOR_10350.gff.gz
+
+# Y en el pangenoma lo saco de:
+# HOR_10350 (V2 from ENA)
+if [ ! -f Pan20/data/HOR_10350.fasta.gz ] && [ ! -f Pan20/data/HOR_10350.fa ]; then
+    wget "https://www.ebi.ac.uk/ena/browser/api/fasta/GCA_903970645.1?download=true&gzip=true" -O Pan20/data/HOR_10350.fasta.gz
+fi
+
+
+#### Reanalize all:
+nohup distance_of_folder_rs/target/release/distance_of_folder_rs --log_dir pangenes/100/minimap2/ --Pan20 > pangenes/100/minimap2/allpangenes_minimap2_100.dist.tsv 2>&1 &
+
+
+
+# =======================================================================================================================================================================
+# =======================================================================================================================================================================
+# COORDINATE VALIDATION: align2graph add_ranges vs FASTA-header annotation
+# (4 combinations: 98/100% identity × gmap/minimap2 add_ranges)
+# Working directory: /scratch/PHG_barleymap/align2graph_validation/
+# =======================================================================================================================================================================
+
+# --- SCRIPTS ---
+# filter_fastas_by_genomes.py  : filter .fna files by Pan20 genome presence in FASTA headers
+# run_align2graph_all.sh       : step 0 = filter, step 1 = run align2graph for all 4 combos
+# filter_logs_by_col1.py       : filter completed logs by ≥18/20 Pan20 genomes in col1
+# align_vs_annot_v2.py         : compute FASTA-header vs col14 coordinate deltas
+# plot_align_vs_annot_v2.py    : boxplot + heatmap of deltas
+
+# --- FULL PIPELINE (run once after a clean start) ---
+
+# Step 0 + Step 1: filter FAStas with ≥18/20 Pan20 genomes, then run align2graph
+# for all 4 DB combinations in parallel (48 jobs × 2 gmap/minimap cores = 96 CPUs)
+#
+#   Shared filtered list → pangenes/filtered_18of20_fastas.txt
+#   Logs                 → pangenes/{98,100}/{gmap,minimap2}/logs/
+#
+cd /scratch/PHG_barleymap/align2graph_validation
+conda activate align2graph_env
+nohup bash run_align2graph_all.sh 48 > run_align2graph_all.log 2>&1 &
+echo $! > run_align2graph_all.pid
+# Monitor: tail -f run_align2graph_all.log
+# Progress: ls pangenes/98/gmap/logs/*.log | wc -l
+# Or:
+# for db in pangenes/98/gmap pangenes/98/minimap2 pangenes/100/gmap pangenes/100/minimap2; do   n=$(find /scratch/PHG_barleymap/align2graph_validation/$db/logs -name "*.log" -newer "$REF" | wc -l);   echo "$db: $n/68584"; done
+
+# Step 2: Filter completed logs by ≥18/20 Pan20 genomes in col1
+# (should match the FASTA pre-filter; also catches any crashed logs)
+#
+PY=/scratch/software-phgv2/miniconda3/envs/align2graph_env/bin/python3
+for DB in pangenes/98/gmap pangenes/98/minimap2 pangenes/100/gmap pangenes/100/minimap2; do
+    $PY filter_logs_by_col1.py \
+        --log_dir ${DB}/logs \
+        --output  ${DB}/filtered_col1_18of20.txt \
+        --min 18 --workers 8
+done
+
+# Step 3: Compute FASTA-header vs col14 coordinate deltas
+for DB in pangenes/98/gmap pangenes/98/minimap2 pangenes/100/gmap pangenes/100/minimap2; do
+    label=$(echo $DB | tr '/' '_')
+    $PY align_vs_annot_v2.py \
+        --log_dir ${DB}/logs \
+        --list    ${DB}/filtered_col1_18of20.txt \
+        --output  ${DB}/align_vs_annot_v3.tsv
+done
+
+# Step 4: Plot boxplots + heatmaps
+for DB in pangenes/98/gmap pangenes/98/minimap2 pangenes/100/gmap pangenes/100/minimap2; do
+    $PY plot_align_vs_annot_v2.py \
+        --input  ${DB}/align_vs_annot_v3.tsv \
+        --output ${DB}/align_vs_annot_v3
+done
+
+# --- NOTES ---
+# Pan20 genomes (20): Akashinriki, B1K-04-12, Barke, Chiba, Du_Li_Huang,
+#   GoldenPromise, Hockett, HOR_10350, HOR_13821, HOR_13942, HOR_21599,
+#   HOR_3081, HOR_3365, HOR_7552, HOR_8148, HOR_9043, Igri, MorexV3, OUN333, Planet
+# Horvu_MOREX_* logs → old Morex assembly → excluded (log_origin returns None).
+# Multimapping rows (col13="Yes") are excluded at the row level in align_vs_annot_v2.py.
+# FASTA coords are 1-based; col14 coords are 0-based → fa_start_0 = fa_start - 1.

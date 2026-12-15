@@ -1,0 +1,83 @@
+nohup ./run_align2graph_18of20_9combos.sh --core-percent 70 > pangenes/run_align2graph_18of20_9combos.nohup.log 2>&1 &
+
+watch -n 2 '
+TOTAL=$(wc -l < pangenes/tasks_9combos.tsv)
+STARTED=$(find pangenes/95 pangenes/98 pangenes/100 -type f -path "*/logs/*.log" 2>/dev/null | wc -l)
+RUNNING=$(pgrep -fc "python3 /scratch/PHG_scripts/barleygraph/align2graph.py")
+DONE=$((STARTED - RUNNING)); [ "$DONE" -lt 0 ] && DONE=0
+PCT=$(awk -v d="$DONE" -v t="$TOTAL" "BEGIN{printf \"%.2f\", (t>0?100*d/t:0)}")
+echo "done~ $DONE / $TOTAL   ($PCT%)   running=$RUNNING   started=$STARTED"
+'
+
+
+
+watch -n 15 '
+LC_ALL=C
+TOTAL=308628
+PER_COMBO=34292
+
+STARTED=$(find pangenes/95 pangenes/98 pangenes/100 -type f -path "*/logs/*.log" 2>/dev/null | wc -l)
+PCT=$(awk -v s="$STARTED" -v t="$TOTAL" "BEGIN{printf \"%.2f\", (t>0?100*s/t:0)}")
+RUNNING=$(pgrep -fc "python3 /scratch/PHG_scripts/barleygraph/align2graph.py")
+
+echo "started: $STARTED/$TOTAL ($PCT%) | running=$RUNNING"
+echo "-----------------------------------------------"
+
+for ID in 95 98 100; do
+  for TOOL in gmap minimap both; do
+    N=$(find pangenes/$ID/$TOOL/logs -type f -name "*.log" 2>/dev/null | wc -l)
+    P=$(awk -v n="$N" -v m="$PER_COMBO" "BEGIN{printf \"%.2f\", (m>0?100*n/m:0)}")
+    echo "$ID/$TOOL: $N/$PER_COMBO ($P%)"
+  done
+done
+'
+
+# Okey:
+
+[1/4] Building .cdna list from: /scratch/PHG_barleymap/align2graph_validation/pangenes/filtered_18of20_fastas.txt
+      .cdna entries: 34292
+[2/4] Preparing output folders
+[3/4] Building task table
+      total tasks: 308628
+      total cores: 100
+      core budget (70%): 70
+      cores per job: 1
+      max parallel jobs: 70
+[4/4] Running tasks with global parallelism = 70
+Done.
+  Success: 308256
+  Failed : 372
+  Failed list: /scratch/PHG_barleymap/align2graph_validation/pangenes/failed_tasks_9combos.tsv
+  Task table : /scratch/PHG_barleymap/align2graph_validation/pangenes/tasks_9combos.tsv
+
+# Now distances:
+
+# 1) Run distance extraction for all 9 combos (95/98/100 x gmap/minimap/both)
+nohup bash run_process_distances_supernew.sh > run_process_distances_supernew.rerun.log 2>&1 &
+
+# 2) Quick monitor of distance progress
+watch -n 15 '
+TOTAL=308628
+STARTED=$(find distances -type f -name "*.distance" 2>/dev/null | wc -l)
+PCT=$(awk -v s="$STARTED" -v t="$TOTAL" "BEGIN{printf "%.2f", (t>0?100*s/t:0)}")
+RUNNING=$(pgrep -fc "ali2graph_ranges_process_distance_panbart.py")
+echo "distance files: $STARTED/$TOTAL ($PCT%) | running=$RUNNING"
+echo "-----------------------------------------------"
+for ID in 95 98 100; do
+  for TOOL in gmap minimap both; do
+    N=$(find distances/$ID/$TOOL -type f -name "*.distance" 2>/dev/null | wc -l)
+    echo "$ID/$TOOL: $N/34292"
+  done
+done
+'
+
+# 3) Build annotation-vs-a2g summary split by multmap status (70% threads by default)
+python summarize_annotation_vs_log_distances.py --workdir .
+
+# Outputs:
+# - distances/anno_vs_a2m.tsv           (logs where multmaps is never Yes)
+# - distances/anno_vs_a2m_multmap.tsv   (logs where any row has multmaps=Yes)
+
+# Optional: custom threads
+# python summarize_annotation_vs_log_distances.py --workdir . --threads 70
+

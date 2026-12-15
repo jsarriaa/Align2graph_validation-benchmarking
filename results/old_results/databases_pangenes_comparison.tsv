@@ -1,0 +1,15 @@
+database	ident	add_ranges	n	exact_start	exact_end
+mmap_pro	95	both	493842	97.7	96.8
+mmap_pro	95	gmap	493748	96.1	95.3
+mmap_pro	95	minimap	493631	97.5	96.7
+mmap_pro	98	both	547421	97	96.1
+mmap_pro	98	gmap	547125	95.3	94.5
+mmap_pro	98	minimap	546855	96.8	96
+mmap_pro	100	both	464427	90.1	89.4
+mmap_pro	100	gmap	461724	88.9	88.2
+mmap_pro	100	minimap	459906	89.9	89.2
+gmap_geno	95	both	502114	96.7	96.6
+gmap_geno	98	both	566469	95.4	95.2
+gmap_geno	100	both	602853	83.9	83.5
+mmap_geno	98	both	560,708	95.4	95.2
+gmap_pro	98	both	563,908	95.4	95.2
