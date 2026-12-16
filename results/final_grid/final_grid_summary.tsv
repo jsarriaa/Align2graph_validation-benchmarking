@@ -16,3 +16,12 @@ mmap_pro	98	both	none	562894	97.74	97.60	99.01	99.02	30912	3375	596	62.6	0	Pan20
 gmap_geno	95	minimap	none	501958	97.38	97.33	98.88	98.89	27156	7135	404	42.5	0	Pan20_gmap_genoali_esplandian
 mmap_geno	95	both	none	497170	97.60	97.47	98.91	98.92	27170	7121	686	72.0	0	Pan20_genoali_esplandian
 mmap_pro	95	gmap	none	498462	96.25	96.20	98.62	98.67	27171	7120	530	55.6	0	Pan20_proali_esplandian
+mmap_pro	95	minimap	none	498324	97.40	97.35	98.90	98.91	27171	7120	414	43.5	0	Pan20_proali_esplandian
+gmap_geno	98	gmap	none	566314	96.17	96.07	98.61	98.63	30889	3398	420	44.1	0	Pan20_gmap_genoali_esplandian
+gmap_geno	98	minimap	none	566024	97.53	97.45	98.98	98.98	30889	3398	332	34.9	0	Pan20_gmap_genoali_esplandian
+gmap_geno	98	both	mem	557316	97.88	97.77	99.11	99.14	30284	4003	610	64.0	0	Pan20_gmap_genoali_esplandian
+gmap_geno	98	both	kmer	557513	97.89	97.78	99.12	99.14	30289	3998	666	69.9	0	Pan20_gmap_genoali_esplandian
+mmap_pro	98	both	mem	553089	97.90	97.78	99.13	99.14	30280	4007	687	72.2	0	Pan20_proali_esplandian
+mmap_pro	98	both	kmer	553767	97.89	97.79	99.13	99.15	30284	4003	713	74.9	0	Pan20_proali_esplandian
+gmap_pro	98	both	none	563983	97.71	97.58	98.99	99.01	30903	3384	553	58.1	0	Pan20_gmap_proali_esplandian
+mmap_geno	98	both	none	560758	97.74	97.61	99.01	99.02	30904	3383	541	56.7	0	Pan20_genoali_esplandian
