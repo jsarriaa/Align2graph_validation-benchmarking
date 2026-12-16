@@ -1,0 +1,7 @@
+graph	run	placements	own_n	reference_n	other_n	no_hit_n	own_%	reference_%	other_%	no_hit_%	own_in_graph_%	reference_in_graph_%	other_in_graph_%	own_exact_%	own_no_coords_%	reference_exact_%	reference_no_coords_%	other_exact_%	other_no_coords_%	no_hit_exact_%	no_hit_no_coords_%
+gmap_geno	full_98_both_none	575850	34475	499653	40580	1142	5.99	86.77	7.05	0.20	99.47	99.36	98.31	97.08	0.01	94.88	1.22	87.89	4.38	4.47	95.36
+gmap_geno	full_98_both_mem	564633	185793	176956	200790	1094	32.91	31.34	35.56	0.19	99.35	99.29	99.21	95.62	0.02	96.06	0.93	93.58	2.20	4.11	95.70
+gmap_geno	full_98_both_kmer	564750	182227	176663	204762	1098	32.27	31.28	36.26	0.19	99.34	99.33	99.18	95.64	0.02	96.15	0.89	93.59	2.14	4.74	95.08
+mmap_pro	full_98_both_none	576269	34487	499909	40739	1134	5.98	86.75	7.07	0.20	99.48	99.36	98.45	97.16	0.02	94.16	1.96	87.33	5.14	4.50	95.24
+mmap_pro	full_98_both_mem	564558	185298	174971	203184	1105	32.82	30.99	35.99	0.20	99.36	99.29	99.24	95.70	0.02	95.89	1.09	91.78	4.05	4.43	95.29
+mmap_pro	full_98_both_kmer	564646	182051	174882	206604	1109	32.24	30.97	36.59	0.20	99.35	99.33	99.21	95.70	0.02	95.95	1.07	92.07	3.73	4.69	95.04

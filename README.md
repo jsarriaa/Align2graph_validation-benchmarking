@@ -170,6 +170,74 @@ Counted this way:
 
 ([`scripts/count_no_coords.py`](scripts/count_no_coords.py), [`results/analyses/no_coords.tsv`](results/analyses/no_coords.tsv))
 
+### Landing genome with k-mer presorting (98%, both)
+
+The landing genome is the genome where GMAP found the hit that align2graph reports for a query. For each evaluated placement it is the transcript's **own genome**, **MorexV3** (for a transcript from another genome), **another genome** (split below by genome), or there is **no hit**.
+
+#### gmap_geno
+
+| landing genome | none n | none % | mem n | mem % | kmer n | kmer % |
+|---|---|---|---|---|---|---|
+| placements | 575,850 | 100 | 564,633 | 100 | 564,750 | 100 |
+| **own genome** | 34,475 | 5.99 | 185,793 | 32.91 | 182,227 | 32.27 |
+| **MorexV3 (query from another genome)** | 499,653 | 86.77 | 176,956 | 31.34 | 176,663 | 31.28 |
+| **other genome** | 40,580 | 7.05 | 200,790 | 35.56 | 204,762 | 36.26 |
+| &nbsp;&nbsp;HOR_21599 | 21,603 | 3.75 | 51,812 | 9.18 | 51,541 | 9.13 |
+| &nbsp;&nbsp;GoldenPromise | 7,859 | 1.36 | 56,371 | 9.98 | 55,160 | 9.77 |
+| &nbsp;&nbsp;Du_Li_Huang | 5,253 | 0.91 | 38,133 | 6.75 | 38,021 | 6.73 |
+| &nbsp;&nbsp;Barke | 1,265 | 0.22 | 11,241 | 1.99 | 11,570 | 2.05 |
+| &nbsp;&nbsp;HOR_7552 | 1,304 | 0.23 | 9,038 | 1.60 | 9,409 | 1.67 |
+| &nbsp;&nbsp;HOR_13821 | 853 | 0.15 | 7,692 | 1.36 | 8,238 | 1.46 |
+| &nbsp;&nbsp;OUN333 | 608 | 0.11 | 5,277 | 0.93 | 5,723 | 1.01 |
+| &nbsp;&nbsp;Akashinriki | 234 | 0.04 | 4,908 | 0.87 | 5,143 | 0.91 |
+| &nbsp;&nbsp;Igri | 326 | 0.06 | 4,510 | 0.80 | 4,789 | 0.85 |
+| &nbsp;&nbsp;Hockett | 292 | 0.05 | 3,738 | 0.66 | 4,010 | 0.71 |
+| &nbsp;&nbsp;HOR_8148 | 138 | 0.02 | 1,691 | 0.30 | 1,936 | 0.34 |
+| &nbsp;&nbsp;HOR_3081 | 159 | 0.03 | 1,480 | 0.26 | 1,803 | 0.32 |
+| &nbsp;&nbsp;HOR_9043 | 125 | 0.02 | 1,305 | 0.23 | 1,921 | 0.34 |
+| &nbsp;&nbsp;Planet | 116 | 0.02 | 862 | 0.15 | 1,138 | 0.20 |
+| &nbsp;&nbsp;HOR_3365 | 75 | 0.01 | 744 | 0.13 | 1,121 | 0.20 |
+| &nbsp;&nbsp;HOR_13942 | 120 | 0.02 | 656 | 0.12 | 1,062 | 0.19 |
+| &nbsp;&nbsp;B1K-04-12 | 149 | 0.03 | 570 | 0.10 | 725 | 0.13 |
+| &nbsp;&nbsp;HOR_10350 | 59 | 0.01 | 416 | 0.07 | 824 | 0.15 |
+| &nbsp;&nbsp;Chiba | 42 | 0.01 | 346 | 0.06 | 628 | 0.11 |
+| **no hit** | 1,142 | 0.20 | 1,094 | 0.19 | 1,098 | 0.19 |
+
+#### mmap_pro
+
+| landing genome | none n | none % | mem n | mem % | kmer n | kmer % |
+|---|---|---|---|---|---|---|
+| placements | 576,269 | 100 | 564,558 | 100 | 564,646 | 100 |
+| **own genome** | 34,487 | 5.98 | 185,298 | 32.82 | 182,051 | 32.24 |
+| **MorexV3 (query from another genome)** | 499,909 | 86.75 | 174,971 | 30.99 | 174,882 | 30.97 |
+| **other genome** | 40,739 | 7.07 | 203,184 | 35.99 | 206,604 | 36.59 |
+| &nbsp;&nbsp;Hockett | 20,093 | 3.49 | 76,652 | 13.58 | 75,353 | 13.35 |
+| &nbsp;&nbsp;Du_Li_Huang | 6,732 | 1.17 | 39,005 | 6.91 | 39,079 | 6.92 |
+| &nbsp;&nbsp;Igri | 6,982 | 1.21 | 31,705 | 5.62 | 31,220 | 5.53 |
+| &nbsp;&nbsp;HOR_9043 | 1,531 | 0.27 | 10,197 | 1.81 | 10,794 | 1.91 |
+| &nbsp;&nbsp;Planet | 1,467 | 0.25 | 9,853 | 1.75 | 10,197 | 1.81 |
+| &nbsp;&nbsp;HOR_13821 | 903 | 0.16 | 7,366 | 1.30 | 7,811 | 1.38 |
+| &nbsp;&nbsp;HOR_21599 | 784 | 0.14 | 4,638 | 0.82 | 5,045 | 0.89 |
+| &nbsp;&nbsp;Chiba | 195 | 0.03 | 4,737 | 0.84 | 4,977 | 0.88 |
+| &nbsp;&nbsp;HOR_3365 | 426 | 0.07 | 3,580 | 0.63 | 4,005 | 0.71 |
+| &nbsp;&nbsp;HOR_7552 | 176 | 0.03 | 3,113 | 0.55 | 3,441 | 0.61 |
+| &nbsp;&nbsp;Barke | 372 | 0.06 | 2,607 | 0.46 | 2,938 | 0.52 |
+| &nbsp;&nbsp;OUN333 | 84 | 0.01 | 2,222 | 0.39 | 2,526 | 0.45 |
+| &nbsp;&nbsp;HOR_13942 | 241 | 0.04 | 1,872 | 0.33 | 2,304 | 0.41 |
+| &nbsp;&nbsp;B1K-04-12 | 406 | 0.07 | 1,498 | 0.27 | 1,525 | 0.27 |
+| &nbsp;&nbsp;HOR_10350 | 116 | 0.02 | 1,464 | 0.26 | 1,845 | 0.33 |
+| &nbsp;&nbsp;HOR_8148 | 145 | 0.03 | 1,408 | 0.25 | 1,621 | 0.29 |
+| &nbsp;&nbsp;GoldenPromise | 60 | 0.01 | 569 | 0.10 | 828 | 0.15 |
+| &nbsp;&nbsp;Akashinriki | 19 | 0.00 | 416 | 0.07 | 616 | 0.11 |
+| &nbsp;&nbsp;HOR_3081 | 7 | 0.00 | 282 | 0.05 | 479 | 0.08 |
+| **no hit** | 1,134 | 0.20 | 1,105 | 0.20 | 1,109 | 0.20 |
+
+- Presorting lands on the transcript's own genome for about a third of the placements (32–33%), against 6% without presorting. MorexV3 still takes about 31%, and about 36% land on another genome.
+- The other genomes are mostly the ones at the top of each graph's ranking by number of ranges (HOR_21599, GoldenPromise, Du_Li_Huang in gmap_geno; Hockett, Du_Li_Huang, Igri in mmap_pro), as expected when several genomes share the query's k-mers equally.
+- "No hit" uses the first transcript of each genome; the benchmark falls back to the next transcript of that genome, so a few of these placements still have a result.
+
+([`scripts/landing_genome_metrics.py`](scripts/landing_genome_metrics.py), [`results/analyses/landing_98_both.summary.tsv`](results/analyses/landing_98_both.summary.tsv) with % in graph and % exact / no coords per landing class, [`results/analyses/landing_98_both.genomes.tsv`](results/analyses/landing_98_both.genomes.tsv) per landing genome)
+
 ## Timeline
 
 | Date (2026) | Step |
@@ -203,6 +271,7 @@ scripts/
   stats_tsv_report.py                    anno_vs_a2m.tsv -> exact / ≤1 kb statistics
   make_status_table.py                   builds the status table above
   count_no_coords.py                     placements with no graph coordinates, exact % with and without them
+  landing_genome_metrics.py              genome where GMAP lands for each query (own, MorexV3, other, none)
   legacy/                                scripts and HOWTOs of the original benchmark
 results/
   final_grid/                            final_grid_summary.tsv, run list, driver log, health log
