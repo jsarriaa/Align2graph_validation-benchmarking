@@ -16,6 +16,7 @@ The **final grid** began on 2026-12-09 at 12:54. It runs 28 configurations, all 
 - **Presorting:** the 98%/`both` runs also with k-mer presorting (`mem`, `kmer`).
 - **Progress:** 26 of 28 configurations are done, including the two 98%/`both`/`none` runs and the 4 presorting runs computed earlier and re-summarised by the grid. The last 2 (`mmap_pro`, 98%, `gmap` and `minimap`) are running. No batch has failed and no run has raised a Python error.
 - **ETA:** early on 2026-12-17 (about 01:00–04:30), judging from the same two runs on `gmap_geno` at 98% (30.2 h and 23.8 h). Batches run longest first, so the batch counts below rise faster near the end of each run.
+- **Queued next:** k-mer presorting (`mem`, `kmer`) at 95% and 100%, `--add_ranges both`, on gmap_geno and mmap_pro: 8 more configurations with the same code and inputs ([`scripts/run_presort_95_100.sh`](scripts/run_presort_95_100.sh)). They start automatically when the grid ends, 3 at a time with 14 processes each (42 cores, the rest of the server stays free), and should take about 6 days (≈ 700–830 CPU h each, from the 98% presorting and the 95%/100% `none` runs).
 
 `exact_start` / `exact_end` are the % of placements whose start or end matches the annotation exactly, and `≤1 kb` the % within 1 kb. `n` is the number of placements evaluated, one per pangene and genome, with HOR_10350 excluded. Multimap pangenes are excluded from n; see [below](#why-n-grows-with-identity).
 
@@ -170,6 +171,14 @@ Counted this way:
 
 ([`scripts/count_no_coords.py`](scripts/count_no_coords.py), [`results/analyses/no_coords.tsv`](results/analyses/no_coords.tsv))
 
+### Accuracy and completeness (figure)
+
+![Accuracy and completeness of align2graph placements](results/figures/accuracy_completeness.png)
+
+One panel per graph. **x:** placements with graph coordinates, % of evaluable placements. **y:** exact start, % of placements with coordinates (the benchmark metric). **Dashed lines:** exact start over all evaluable placements (x × y), so points on the same line have the same overall result. Colour is the minimum identity, shape is `--add_ranges`, and hollow diamonds are `both` with k-mer presorting. mmap_pro 98% `gmap` / `minimap` are still running and not yet in the figure.
+
+([`scripts/plot_accuracy_completeness.py`](scripts/plot_accuracy_completeness.py), from [`results/analyses/no_coords.tsv`](results/analyses/no_coords.tsv))
+
 ### Landing genome with k-mer presorting (98%, both)
 
 The landing genome is the genome where GMAP found the hit that align2graph reports for a query. For each evaluated placement it is the transcript's **own genome**, **MorexV3** (for a transcript from another genome), **another genome** (split below by genome), or there is **no hit**.
@@ -249,7 +258,7 @@ The landing genome is the genome where GMAP found the hit that align2graph repor
 | Dec 9 | Old results moved aside. Final grid launched (28 configurations, fixed code, no presorting) |
 | Dec 14 | 10 new configurations done; analysis of multimap counts and the 69 pangenes with no hit at 100% |
 | Dec 15 | 15 new configurations done (all 95% runs except `mmap_pro`/`minimap`); 98%/`both`/`none` runs re-summarised |
-| Dec 16 | 26 of 28 configurations done: all 95% runs, all 98%/`both` runs (4 graphs, plus presorting re-summarised) and `gmap_geno` 98% `gmap`/`minimap`. Last 2 (`mmap_pro` 98% `gmap`/`minimap`) running |
+| Dec 16 | 26 of 28 configurations done: all 95% runs, all 98%/`both` runs (4 graphs, plus presorting re-summarised) and `gmap_geno` 98% `gmap`/`minimap`. Last 2 (`mmap_pro` 98% `gmap`/`minimap`) running. Placements with no coordinates counted and classified; landing-genome metrics; new accuracy vs completeness figure. Presorting at 95% and 100% queued |
 
 ## Repository layout
 
@@ -272,6 +281,8 @@ scripts/
   make_status_table.py                   builds the status table above
   count_no_coords.py                     placements with no graph coordinates, exact % with and without them
   landing_genome_metrics.py              genome where GMAP lands for each query (own, MorexV3, other, none)
+  plot_accuracy_completeness.py          accuracy vs completeness figure (results/figures/)
+  run_presort_95_100.sh                  presorting (mem, kmer) at 95% and 100%, queued after the grid
   legacy/                                scripts and HOWTOs of the original benchmark
 results/
   final_grid/                            final_grid_summary.tsv, run list, driver log, health log
