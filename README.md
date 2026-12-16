@@ -108,6 +108,68 @@ On the pangenes common to all three thresholds, the ranking is unchanged, so it 
 
 ([`results/presorting_98/`](results/presorting_98))
 
+### Placements with no graph coordinates
+
+`stats_tsv_report.py` drops `.` cells before counting, so `n` and the exact % above leave out placements where align2graph gave **no coordinate** for a genome that has a transcript in the pangene. They are 22–47% of all non-exact placements, and 1.2–3.5% of all placements. The last two columns count them as failures.
+
+- **evaluable:** every pangene × genome where that genome has a transcript (multimap pangenes and HOR_10350 excluded).
+- **n (benchmark):** placements counted by `stats_tsv_report.py`. The gap to *evaluable* is *no coords* plus 140–600 cells per run that are not a distance (translocation flag only, or `?`).
+- The grid ran `minimap` / `gmap` only for gmap_geno and mmap_pro. mmap_pro 98% `minimap` / `gmap` are still running; this table is not updated until the grid ends.
+
+#### gmap_geno
+
+| ident | add_ranges | presorting | evaluable | n (benchmark) | no coords | % no coords | exact_start (benchmark) | exact_end (benchmark) | **exact_start incl. no coords** | **exact_end incl. no coords** |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 95 | both | none | 508,588 | 502,132 | 6,031 | 1.19 | 97.58 | 97.46 | **96.34** | **96.22** |
+| 95 | minimap | none | 508,588 | 501,958 | 6,219 | 1.22 | 97.38 | 97.33 | **96.11** | **96.06** |
+| 95 | gmap | none | 508,588 | 502,085 | 6,089 | 1.20 | 96.23 | 96.18 | **95.00** | **94.95** |
+| 98 | both | none | 575,850 | 566,539 | 8,981 | 1.56 | 97.73 | 97.59 | **96.15** | **96.01** |
+| 98 | both | mem | 564,633 | 557,316 | 7,140 | 1.26 | 97.88 | 97.77 | **96.61** | **96.50** |
+| 98 | both | kmer | 564,750 | 557,513 | 7,044 | 1.25 | 97.89 | 97.78 | **96.63** | **96.52** |
+| 98 | minimap | none | 575,850 | 566,024 | 9,519 | 1.65 | 97.53 | 97.45 | **95.86** | **95.79** |
+| 98 | gmap | none | 575,850 | 566,314 | 9,206 | 1.60 | 96.17 | 96.07 | **94.58** | **94.48** |
+| 100 | both | none | 617,546 | 603,061 | 14,347 | 2.32 | 98.03 | 98.02 | **95.73** | **95.72** |
+| 100 | minimap | none | 617,546 | 597,724 | 19,634 | 3.18 | 97.85 | 97.87 | **94.71** | **94.73** |
+| 100 | gmap | none | 617,546 | 600,118 | 17,286 | 2.80 | 96.79 | 96.84 | **94.06** | **94.11** |
+
+#### mmap_pro
+
+| ident | add_ranges | presorting | evaluable | n (benchmark) | no coords | % no coords | exact_start (benchmark) | exact_end (benchmark) | **exact_start incl. no coords** | **exact_end incl. no coords** |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 95 | both | none | 508,856 | 498,507 | 9,838 | 1.93 | 97.61 | 97.48 | **95.62** | **95.50** |
+| 95 | minimap | none | 508,856 | 498,324 | 10,041 | 1.97 | 97.40 | 97.35 | **95.39** | **95.33** |
+| 95 | gmap | none | 508,856 | 498,462 | 9,893 | 1.94 | 96.25 | 96.20 | **94.29** | **94.24** |
+| 98 | both | none | 576,269 | 562,894 | 12,959 | 2.25 | 97.74 | 97.60 | **95.47** | **95.33** |
+| 98 | both | mem | 564,558 | 553,089 | 11,241 | 1.99 | 97.90 | 97.78 | **95.91** | **95.80** |
+| 98 | both | kmer | 564,646 | 553,767 | 10,676 | 1.89 | 97.89 | 97.79 | **96.01** | **95.91** |
+| 100 | both | none | 617,468 | 601,195 | 16,119 | 2.61 | 98.03 | 98.05 | **95.45** | **95.46** |
+| 100 | minimap | none | 617,468 | 595,846 | 21,418 | 3.47 | 97.85 | 97.89 | **94.42** | **94.46** |
+| 100 | gmap | none | 617,468 | 598,246 | 19,065 | 3.09 | 96.78 | 96.86 | **93.77** | **93.85** |
+
+#### gmap_pro (`both` only)
+
+| ident | add_ranges | presorting | evaluable | n (benchmark) | no coords | % no coords | exact_start (benchmark) | exact_end (benchmark) | **exact_start incl. no coords** | **exact_end incl. no coords** |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 95 | both | none | 508,644 | 499,677 | 8,511 | 1.67 | 97.57 | 97.45 | **95.85** | **95.74** |
+| 98 | both | none | 576,110 | 563,983 | 11,742 | 2.04 | 97.71 | 97.58 | **95.65** | **95.53** |
+| 100 | both | none | 617,551 | 601,530 | 15,863 | 2.57 | 98.02 | 98.04 | **95.48** | **95.49** |
+
+#### mmap_geno (`both` only)
+
+| ident | add_ranges | presorting | evaluable | n (benchmark) | no coords | % no coords | exact_start (benchmark) | exact_end (benchmark) | **exact_start incl. no coords** | **exact_end incl. no coords** |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 95 | both | none | 508,840 | 497,170 | 11,072 | 2.18 | 97.60 | 97.47 | **95.36** | **95.23** |
+| 98 | both | none | 576,113 | 560,758 | 14,841 | 2.58 | 97.74 | 97.61 | **95.14** | **95.00** |
+| 100 | both | none | 617,400 | 597,194 | 19,922 | 3.23 | 98.03 | 98.04 | **94.83** | **94.83** |
+
+Counted this way:
+- **gmap_geno is the best graph at every identity** (96.15 exact_start at 98%/`both`, against 95.47–95.65 for the others); the difference between graphs is almost all in the missing coordinates.
+- **95% > 98% > 100% within each graph**: 100% has the most placements with no coordinates.
+- **`both` > `minimap` > `gmap`** still holds.
+- **Presorting gains about 0.5 points** at 98% (gmap_geno 96.15 → 96.6), not 0.15.
+
+([`scripts/count_no_coords.py`](scripts/count_no_coords.py), [`results/analyses/no_coords.tsv`](results/analyses/no_coords.tsv))
+
 ## Timeline
 
 | Date (2026) | Step |
@@ -140,6 +202,7 @@ scripts/
   summarize_annotation_vs_log_distances.py   distances -> anno_vs_a2m(.multmap).tsv
   stats_tsv_report.py                    anno_vs_a2m.tsv -> exact / ≤1 kb statistics
   make_status_table.py                   builds the status table above
+  count_no_coords.py                     placements with no graph coordinates, exact % with and without them
   legacy/                                scripts and HOWTOs of the original benchmark
 results/
   final_grid/                            final_grid_summary.tsv, run list, driver log, health log
