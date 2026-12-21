@@ -1,0 +1,25 @@
+# [2026-12-16 12:16:17] queued, waiting for run_final_grid.sh to end
+# start: jue 17 dic 2026 01:31:17 CET
+# host: esplandian  cores: 100  parallel runs: 3 x 14 jobs, batch size 50
+# align2graph_kmerprofile.py md5: 70830f82d14b3d1a8e08704fad056520
+# run_a2g_kmer_batched.py md5: bffe7469238a716f6e8a70dbb2f655c0
+# run_final_one.sh md5: 0e80cce8126def4a2428aefad3ff640a
+# runs: 8
+# [2026-12-17 01:31:17] start gmap_geno 100 both kmer
+# [2026-12-17 01:31:17] start gmap_geno 100 both mem
+# [2026-12-17 01:31:17] start mmap_pro 100 both mem
+# [2026-12-18 20:02:38] align2graph gmap_geno 100 both mem: # finished: 686 batches, 0 failed, 42.52h
+# [2026-12-18 20:04:19] RESULT gmap_geno 100 both mem n=599289 exact_start=98.05 exact_end=98.04 failed_batches=0
+# [2026-12-18 20:04:19] start mmap_pro 100 both kmer
+# [2026-12-18 23:58:05] align2graph mmap_pro 100 both mem: # finished: 686 batches, 0 failed, 46.45h
+# [2026-12-18 23:59:42] RESULT mmap_pro 100 both mem n=596051 exact_start=98.05 exact_end=98.06 failed_batches=0
+# [2026-12-18 23:59:42] start gmap_geno 95 both mem
+# [2026-12-19 00:45:02] align2graph gmap_geno 100 both kmer: # finished: 686 batches, 0 failed, 47.23h
+# [2026-12-19 00:46:36] RESULT gmap_geno 100 both kmer n=599587 exact_start=98.05 exact_end=98.04 failed_batches=0
+# [2026-12-19 00:46:36] start gmap_geno 95 both kmer
+# [2026-12-21 00:07:15] align2graph mmap_pro 100 both kmer: # finished: 686 batches, 0 failed, 52.05h
+# [2026-12-21 00:08:56] RESULT mmap_pro 100 both kmer n=596425 exact_start=98.04 exact_end=98.06 failed_batches=0
+# [2026-12-21 00:08:56] start mmap_pro 95 both mem
+# [2026-12-21 06:48:03] align2graph gmap_geno 95 both mem: # finished: 686 batches, 0 failed, 54.81h
+# [2026-12-21 06:49:39] RESULT gmap_geno 95 both mem n=492434 exact_start=97.80 exact_end=97.67 failed_batches=0
+# [2026-12-21 06:49:39] start mmap_pro 95 both kmer

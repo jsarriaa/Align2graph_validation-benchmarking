@@ -122,7 +122,7 @@ def main():
             out.write(f'### {graph}\n\n{head}\n' + '|---' * 11 + '|\n')
             for ident in ['95', '98', '100']:
                 for ranges in ['both', 'minimap', 'gmap']:
-                    modes = ['none', 'mem', 'kmer'] if (ident, ranges) == ('98', 'both') else ['none']
+                    modes = ['none', 'mem', 'kmer'] if ranges == 'both' else ['none']
                     for mode in modes:
                         r = runs.get((graph, ident, ranges, mode))
                         if r is None:

@@ -31,7 +31,7 @@ def xy(r):
     return 100 * n / ev, float(r['exact_start'])
 
 pts = [xy(r) for r in rows]
-xmin, xmax = min(p[0] for p in pts) - 0.25, max(p[0] for p in pts) + 0.25
+xmin, xmax = min(p[0] for p in pts) - 0.25, max(p[0] for p in pts) + 0.4
 ymin, ymax = min(p[1] for p in pts) - 0.3, max(p[1] for p in pts) + 0.25
 
 fig, axes = plt.subplots(2, 2, figsize=(9, 7.2), sharex=True, sharey=True)
@@ -58,16 +58,24 @@ for ax, graph in zip(axes.flat, GRAPHS):
         ax.scatter(x, y, s=70, marker=MARK[r['add_ranges']], zorder=3,
                    facecolor='white' if presort else c, edgecolor=c if presort else 'white',
                    linewidth=1.6 if presort else 1.5)
-        if presort:
-            ax.annotate(r['presorting'], (x, y), xytext=(6, 0 if r['presorting'] == 'kmer' else -9),
-                        textcoords='offset points', fontsize=7, color=TEXT2, va='center')
+    # one label per presorting pair (mem and kmer nearly overlap), centred above the pair
+    for ident in ('95', '98', '100'):
+        ps = [r for r in rows if r['graph'] == graph and r['minident'] == ident and r['presorting'] != 'none']
+        if ps:
+            px = sum(xy(r)[0] for r in ps) / len(ps)
+            py = max(xy(r)[1] for r in ps)
+            ax.annotate(', '.join(r['presorting'] for r in sorted(ps, key=lambda r: r['presorting'], reverse=True)),
+                        (px, py), xytext=(0, 8), textcoords='offset points', fontsize=7, color=TEXT2,
+                        ha='center', va='bottom')
     # direct identity labels next to the 'both / none' point of each identity
     for r in rows:
         if r['graph'] == graph and r['add_ranges'] == 'both' and r['presorting'] == 'none':
             x, y = xy(r)
-            right = r['minident'] == '95'
-            ax.annotate(f"{r['minident']}%", (x, y), xytext=(8, -10) if right else (-9, 7), textcoords='offset points',
-                        fontsize=8.5, fontweight='bold', color=TEXT, ha='left' if right else 'right')
+            # 95%: below right; 98%: above left; 100%: right (its presorting points sit to the left)
+            off, ha, va = {'95': ((8, -12), 'left', 'baseline'), '98': ((-9, 7), 'right', 'baseline'),
+                           '100': ((9, 0), 'left', 'center')}[r['minident']]
+            ax.annotate(f"{r['minident']}%", (x, y), xytext=off, textcoords='offset points',
+                        fontsize=8.5, fontweight='bold', color=TEXT, ha=ha, va=va)
     ax.set_title(graph, color=TEXT, fontsize=10, loc='left', fontweight='bold')
     ax.set_xlim(xmin, xmax)
     ax.set_ylim(ymin, ymax)
