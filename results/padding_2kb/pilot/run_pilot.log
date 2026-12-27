@@ -1,0 +1,10 @@
+# [2026-12-21 09:46:11] start pilot; script md5 315c4a27
+# [2026-12-21 12:43:02] align2graph: # finished: 40 batches, 0 failed, 2.95h
+# baseline logs linked: 2000
+# [2026-12-21 12:43:19] pad2kb stats: anno_vs_a2m_multmap.tsv
+anno_vs_a2m.tsv
+stats_report_combo_thresh98_mapperboth.tsv
+stats_report_genome_thresh98_mapperboth.tsv
+# [2026-12-21 12:43:19] baseline_1kb stats: anno_vs_a2m_multmap.tsv
+anno_vs_a2m.tsv
+# [2026-12-21 12:43:19] pilot done

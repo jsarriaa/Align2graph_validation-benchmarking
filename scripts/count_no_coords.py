@@ -94,6 +94,8 @@ def main():
     ap.add_argument('--list', required=True, help='input pangene FASTA list')
     ap.add_argument('--distances', required=True, help='distances/by_yaml folder of the grid')
     ap.add_argument('--cache', help='JSON cache of the genomes of each pangene (built on first use)')
+    ap.add_argument('--suffix', default='', help="only runs whose folder ends in this suffix, e.g. pad2kb for the "
+                    '2 kb padding runs (default: runs without suffix, 1 kb padding)')
     ap.add_argument('--threads', type=int, default=32)
     ap.add_argument('--tsv', required=True)
     ap.add_argument('--md', required=True)
@@ -105,7 +107,9 @@ def main():
         yaml, run = tsv.split(os.sep)[-4:-2]
         if yaml not in LABEL:
             continue
-        _, ident, ranges, mode = run.split('_')
+        _, ident, ranges, mode, *suffix = run.split('_')
+        if '_'.join(suffix) != a.suffix:
+            continue
         runs[(LABEL[yaml], ident, ranges, mode)] = count_run(tsv, have)
 
     fields = ['evaluable', 'n', 'no_coords', 'other', 'pct_no_coords',

@@ -1,0 +1,5 @@
+graph	minident	add_ranges	presorting	evaluable	n	no_coords	other	pct_no_coords	exact_start	exact_end	exact_start_all	exact_end_all
+gmap_geno	100	both	mem	614177	599344	14693	140	2.39	99.10	99.15	96.71	96.76
+gmap_geno	98	both	mem	564633	557383	7072	178	1.25	98.95	98.89	97.68	97.62
+mmap_pro	100	both	mem	614008	596090	17762	156	2.89	99.11	99.17	96.22	96.27
+mmap_pro	98	both	mem	564558	553143	11187	228	1.98	98.98	98.90	96.98	96.90

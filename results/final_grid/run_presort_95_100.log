@@ -23,3 +23,18 @@
 # [2026-12-21 06:48:03] align2graph gmap_geno 95 both mem: # finished: 686 batches, 0 failed, 54.81h
 # [2026-12-21 06:49:39] RESULT gmap_geno 95 both mem n=492434 exact_start=97.80 exact_end=97.67 failed_batches=0
 # [2026-12-21 06:49:39] start mmap_pro 95 both kmer
+# [2026-12-21 11:42:09] align2graph gmap_geno 95 both kmer: # finished: 686 batches, 0 failed, 58.93h
+# [2026-12-21 11:44:14] RESULT gmap_geno 95 both kmer n=492859 exact_start=97.80 exact_end=97.67 failed_batches=0
+# [2026-12-23 10:42:27] align2graph mmap_pro 95 both mem: # finished: 686 batches, 0 failed, 58.56h
+# [2026-12-23 10:44:57] RESULT mmap_pro 95 both mem n=488472 exact_start=97.82 exact_end=97.70 failed_batches=0
+# [2026-12-23 19:20:27] align2graph mmap_pro 95 both kmer: # finished: 686 batches, 0 failed, 60.51h
+# [2026-12-23 19:21:42] RESULT mmap_pro 95 both kmer n=489574 exact_start=97.82 exact_end=97.70 failed_batches=0
+# end: mié 23 dic 2026 19:21:42 CET
+gmap_geno	100	both	mem	599289	98.05	98.04	99.25	99.30	33026	1197	593	62.3	0	Pan20_gmap_genoali_esplandian
+mmap_pro	100	both	mem	596051	98.05	98.06	99.26	99.31	33017	1206	648	68.1	0	Pan20_proali_esplandian
+gmap_geno	100	both	kmer	599587	98.05	98.04	99.25	99.30	33043	1180	659	69.1	0	Pan20_gmap_genoali_esplandian
+mmap_pro	100	both	kmer	596425	98.04	98.06	99.26	99.31	33040	1183	726	76.2	0	Pan20_proali_esplandian
+gmap_geno	95	both	mem	492434	97.80	97.67	99.07	99.07	26547	7744	764	80.2	0	Pan20_gmap_genoali_esplandian
+gmap_geno	95	both	kmer	492859	97.80	97.67	99.07	99.07	26565	7726	821	86.2	0	Pan20_gmap_genoali_esplandian
+mmap_pro	95	both	mem	488472	97.82	97.70	99.08	99.09	26542	7749	816	85.7	0	Pan20_proali_esplandian
+mmap_pro	95	both	kmer	489574	97.82	97.70	99.09	99.10	26569	7722	844	88.6	0	Pan20_proali_esplandian

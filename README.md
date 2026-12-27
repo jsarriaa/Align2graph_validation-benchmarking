@@ -9,15 +9,18 @@ It holds the code, configs, input list and result tables, plus documentation of 
 - [docs/METHODS.md](docs/METHODS.md): the pipeline, the metrics, the bugs and fixes, k-mer presorting and code versions.
 - [docs/DATA.md](docs/DATA.md): where the input sequences, graph and software come from. **The FASTA files are not in this repository.**
 
-## Current status (2026-12-21 08:32)
+## Current status (2026-12-27 11:30)
 
 - **Final grid:** all 28 configurations are done (2026-12-09 to 12-17), all with the fixed code (`align2graph_kmerprofile.py`, md5 `70830f82…`). No batch failed and no run raised a Python error.
   - **Graphs:** the 4 graphs at 3 identities with `--add_ranges both`; gmap_geno and mmap_pro also with `gmap` only and `minimap` only.
   - **Presorting:** the 98%/`both` runs also with k-mer presorting (`mem`, `kmer`).
-- **Presorting at 95% and 100%** (rows 29–36, [`scripts/run_presort_95_100.sh`](scripts/run_presort_95_100.sh)): `mem` and `kmer`, `--add_ranges both`, on gmap_geno and mmap_pro, with the same code and inputs. Started on 2026-12-17 at 01:31, 3 at a time with 14 processes each.
-  - **Done:** all 4 runs at 100% and gmap_geno 95% `mem`. Each took 46–55 h.
-  - **Running:** gmap_geno 95% `kmer` (607/686 batches), and mmap_pro 95% `mem` and `kmer`, which started on 12-21 at 00:09 and 06:50.
-  - **ETA:** the last result is expected around 2026-12-23 to 12-24. The 95% runs take about 55–65 h each.
+- **Presorting at 95% and 100%** (rows 29–36, [`scripts/run_presort_95_100.sh`](scripts/run_presort_95_100.sh)): all 8 runs are done (2026-12-17 to 12-23), no batch failed. Same code and inputs as the grid.
+- **2 kb padding** ([section below](#2-kb-padding)): the minimum padding of the graph ranges raised from 1 kb to 2 kb.
+  - **Done:** gmap_geno and mmap_pro at 98% and 100%, `both`, `mem`. No batch failed.
+  - **Running:** the same two graphs at 95%, `both`, `mem` ([`scripts/run_pad2kb_95.sh`](scripts/run_pad2kb_95.sh)), expected on 2026-12-29.
+  - **Queued:** 18 more runs, all `both`: gmap_geno and mmap_pro without presorting and with `kmer`, then gmap_pro and mmap_geno without presorting, each at 95%, 98% and 100% ([`scripts/run_pad2kb_BED.sh`](scripts/run_pad2kb_BED.sh)). Expected to end around 2027-01-05.
+
+The tables below use 1 kb padding, except where 2 kb is stated.
 
 `exact_start` / `exact_end` are the % of placements whose start or end matches the annotation exactly, and `≤1 kb` the % within 1 kb. `n` is the number of placements evaluated, one per pangene and genome, with HOR_10350 excluded. Multimap pangenes are excluded from n; see [below](#why-n-grows-with-identity).
 
@@ -56,9 +59,9 @@ It holds the code, configs, input list and result tables, plus documentation of 
 | 31 | mmap_pro | 100 | both | mem | ✅ done | 596,051 | 98.05 | 98.06 | 99.26 | 99.31 | 1,206 | 648 |
 | 32 | mmap_pro | 100 | both | kmer | ✅ done | 596,425 | 98.04 | 98.06 | 99.26 | 99.31 | 1,183 | 726 |
 | 33 | gmap_geno | 95 | both | mem | ✅ done | 492,434 | 97.80 | 97.67 | 99.07 | 99.07 | 7,744 | 764 |
-| 34 | gmap_geno | 95 | both | kmer | ⏳ running (607/686 batches) | | | | | | | |
-| 35 | mmap_pro | 95 | both | mem | ⏳ running (16/686 batches) | | | | | | | |
-| 36 | mmap_pro | 95 | both | kmer | ⏳ running (1/686 batches) | | | | | | | |
+| 34 | gmap_geno | 95 | both | kmer | ✅ done | 492,859 | 97.80 | 97.67 | 99.07 | 99.07 | 7,726 | 821 |
+| 35 | mmap_pro | 95 | both | mem | ✅ done | 488,472 | 97.82 | 97.70 | 99.08 | 99.09 | 7,749 | 816 |
+| 36 | mmap_pro | 95 | both | kmer | ✅ done | 489,574 | 97.82 | 97.70 | 99.09 | 99.10 | 7,722 | 844 |
 
 Rows 17, 18 and 25–28 were computed on 2026-12-03 to 12-06 with the same fixes (padding fix, same parameters). The grid only re-summarised them.
 
@@ -80,9 +83,10 @@ To regenerate this table, run [`scripts/make_status_table.py`](scripts/make_stat
    - At 100%, 69 pangenes get no hit at all, even against their own genome, because of GMAP artifacts such as non-canonical introns and small indels ([details](docs/METHODS.md#why-69-pangenes-have-no-hit-at-100-identity)).
    - So 98% is likely the more robust choice for real queries.
 5. **k-mer presorting:**
-   - **On the benchmark metric it adds little.** At 98% it gives +0.15 points against `none` (about +0.04 on common pangenes). At 100% it gives +0.01–0.02. At 95% (gmap_geno `mem`) it gives +0.22.
+   - **On the benchmark metric it adds little.** At 98% it gives +0.15 points against `none` (about +0.04 on common pangenes). At 100% it gives +0.01–0.02. At 95% it gives +0.21–0.22. `mem` and `kmer` are as accurate as each other (within 0.01 points).
    - **Counting placements with no coordinates, it helps at 95% and 98% but not at 100%.** It fills in missing coordinates at 95% and 98% (about +0.5 points, see [below](#placements-with-no-graph-coordinates)). At 100% it leaves slightly more placements without coordinates (−0.06 on gmap_geno, −0.27 on mmap_pro).
-   - **Cost:** 5–20% more CPU at 98% and about 12% at 95% (gmap_geno `mem`). At 100%, `mem` costs about the same as `none`, and `kmer` up to about 10% more. It adds about 600 multimap pangenes at 95% and 98%, and about 180 at 100%.
+   - **Cost:** 5–20% more CPU at 98% and 12–21% at 95%. At 100%, `mem` costs about the same as `none`, and `kmer` up to about 10% more. It adds about 600 multimap pangenes at 95% and 98%, and about 180 at 100%.
+6. **2 kb padding adds about 1.1 points at no extra cost.** At 98% and 100%, on both graphs tested, exact_start goes from 97.9–98.05 to 98.95–99.11 and exact_end from 97.8–98.06 to 98.89–99.17 ([details](#2-kb-padding)). It is a bigger gain than presorting.
 
 ### Why n grows with identity
 
@@ -114,7 +118,7 @@ On the pangenes common to all three thresholds, the ranking is unchanged, so it 
 |---|---|---|---|---|---|---|---|---|
 | gmap_geno | 95 | none | 502,132 | 97.58 | 97.46 | 7,135 | 681 | 71.5 |
 | gmap_geno | 95 | mem | 492,434 | 97.80 | 97.67 | 7,744 | 764 | 80.2 |
-| gmap_geno | 95 | kmer | running | | | | | |
+| gmap_geno | 95 | kmer | 492,859 | 97.80 | 97.67 | 7,726 | 821 | 86.2 |
 | gmap_geno | 98 | none | 566,539 | 97.73 | 97.59 | 3,398 | 580 | 60.9 |
 | gmap_geno | 98 | mem | 557,316 | 97.88 | 97.77 | 4,003 | 610 | 64.0 |
 | gmap_geno | 98 | kmer | 557,513 | 97.89 | 97.78 | 3,998 | 666 | 69.9 |
@@ -122,8 +126,8 @@ On the pangenes common to all three thresholds, the ranking is unchanged, so it 
 | gmap_geno | 100 | mem | 599,289 | 98.05 | 98.04 | 1,197 | 593 | 62.3 |
 | gmap_geno | 100 | kmer | 599,587 | 98.05 | 98.04 | 1,180 | 659 | 69.1 |
 | mmap_pro | 95 | none | 498,507 | 97.61 | 97.48 | 7,120 | 700 | 73.5 |
-| mmap_pro | 95 | mem | running | | | | | |
-| mmap_pro | 95 | kmer | running | | | | | |
+| mmap_pro | 95 | mem | 488,472 | 97.82 | 97.70 | 7,749 | 816 | 85.7 |
+| mmap_pro | 95 | kmer | 489,574 | 97.82 | 97.70 | 7,722 | 844 | 88.6 |
 | mmap_pro | 98 | none | 562,894 | 97.74 | 97.60 | 3,375 | 596 | 62.6 |
 | mmap_pro | 98 | mem | 553,089 | 97.90 | 97.78 | 4,007 | 687 | 72.2 |
 | mmap_pro | 98 | kmer | 553,767 | 97.89 | 97.79 | 4,003 | 713 | 74.9 |
@@ -133,13 +137,37 @@ On the pangenes common to all three thresholds, the ranking is unchanged, so it 
 
 The 98% rows were computed on 2026-12-03 to 12-06 ([`results/presorting_98/`](results/presorting_98)), the 95% and 100% rows from 2026-12-17 ([`results/final_grid/`](results/final_grid)).
 
+### 2 kb padding
+
+With `--add_ranges`, align2graph cuts each graph range from the genome with some padding on each side and aligns the transcript to it. With the 1 kb minimum, about 4% of the placements had one end of the transcript cut off, because the range was shorter than the gene. These runs change only that minimum: `MIN_PADDING_DEFAULT` from 1000 to 2000 in `align2graph_kmerprofile.py` (md5 `315c4a27…`). In later versions of align2graph it is the option `--min_range_padding 2000`.
+
+All rows use `--add_ranges both` and `mem` presorting:
+
+| Graph | Identity | Padding | n | exact_start | exact_end | start ≤1 kb | end ≤1 kb | Multimap pangenes | CPU h | exact_start incl. no coords | exact_end incl. no coords |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| gmap_geno | 98 | 1 kb | 557,316 | 97.88 | 97.77 | 99.11 | 99.14 | 4,003 | 610 | 96.61 | 96.50 |
+| gmap_geno | 98 | 2 kb | 557,383 | **98.95** | **98.89** | 99.40 | 99.43 | 4,003 | 607 | **97.68** | **97.62** |
+| gmap_geno | 100 | 1 kb | 599,289 | 98.05 | 98.04 | 99.25 | 99.30 | 1,197 | 593 | 95.67 | 95.66 |
+| gmap_geno | 100 | 2 kb | 599,344 | **99.10** | **99.15** | 99.57 | 99.60 | 1,197 | 601 | **96.71** | **96.76** |
+| mmap_pro | 98 | 1 kb | 553,089 | 97.90 | 97.78 | 99.13 | 99.14 | 4,007 | 687 | 95.91 | 95.80 |
+| mmap_pro | 98 | 2 kb | 553,143 | **98.98** | **98.90** | 99.42 | 99.44 | 4,007 | 675 | **96.98** | **96.90** |
+| mmap_pro | 100 | 1 kb | 596,051 | 98.05 | 98.06 | 99.26 | 99.31 | 1,206 | 648 | 95.18 | 95.19 |
+| mmap_pro | 100 | 2 kb | 596,090 | **99.11** | **99.17** | 99.58 | 99.61 | 1,206 | 610 | **96.22** | **96.27** |
+
+- The gain is about the same in the four cases: +1.05 to +1.08 points in exact_start and +1.11 to +1.12 in exact_end.
+- The number of placements, the multimap pangenes and the CPU time stay practically the same.
+- The missing coordinates hardly change, so the gain comes from placements that had the wrong end before.
+- **Pilot:** 2,000 random pangenes (gmap_geno, 98%, `both`, no presorting) were run first, on 2026-12-21. Exact start went from 97.71 to 98.70 and exact end from 97.38 to 98.75. A few placements got worse (4 starts and 9 ends, against 305 and 436 fixed), when the longer padding reached a neighbouring sequence.
+
+([`results/padding_2kb/`](results/padding_2kb), [`scripts/run_pad2kb_rerun.sh`](scripts/run_pad2kb_rerun.sh), [`scripts/run_pad2kb_one.sh`](scripts/run_pad2kb_one.sh), [`scripts/run_pad2kb_pilot.sh`](scripts/run_pad2kb_pilot.sh))
+
 ### Placements with no graph coordinates
 
 `stats_tsv_report.py` drops `.` cells before counting, so `n` and the exact % above leave out placements where align2graph gave **no coordinate** for a genome that has a transcript in the pangene. They are 22–47% of all non-exact placements, and 1.2–3.5% of all placements. The last two columns count them as failures.
 
 - **evaluable:** every pangene × genome where that genome has a transcript (multimap pangenes and HOR_10350 excluded).
 - **n (benchmark):** placements counted by `stats_tsv_report.py`. The gap to *evaluable* is *no coords* plus 140–600 cells per run that are not a distance (translocation flag only, or `?`).
-- The grid ran `minimap` / `gmap` only for gmap_geno and mmap_pro. Presorting rows are included as their runs finish (gmap_geno 95% `kmer` and mmap_pro 95% `mem` / `kmer` are still running).
+- The grid ran `minimap` / `gmap` only for gmap_geno and mmap_pro. All rows use 1 kb padding; the 2 kb runs are in the [section above](#2-kb-padding).
 
 #### gmap_geno
 
@@ -147,6 +175,7 @@ The 98% rows were computed on 2026-12-03 to 12-06 ([`results/presorting_98/`](re
 |---|---|---|---|---|---|---|---|---|---|---|
 | 95 | both | none | 508,588 | 502,132 | 6,031 | 1.19 | 97.58 | 97.46 | **96.34** | **96.22** |
 | 95 | both | mem | 497,288 | 492,434 | 4,624 | 0.93 | 97.80 | 97.67 | **96.85** | **96.72** |
+| 95 | both | kmer | 497,620 | 492,859 | 4,504 | 0.91 | 97.80 | 97.67 | **96.87** | **96.74** |
 | 95 | minimap | none | 508,588 | 501,958 | 6,219 | 1.22 | 97.38 | 97.33 | **96.11** | **96.06** |
 | 95 | gmap | none | 508,588 | 502,085 | 6,089 | 1.20 | 96.23 | 96.18 | **95.00** | **94.95** |
 | 98 | both | none | 575,850 | 566,539 | 8,981 | 1.56 | 97.73 | 97.59 | **96.15** | **96.01** |
@@ -165,6 +194,8 @@ The 98% rows were computed on 2026-12-03 to 12-06 ([`results/presorting_98/`](re
 | ident | add_ranges | presorting | evaluable | n (benchmark) | no coords | % no coords | exact_start (benchmark) | exact_end (benchmark) | **exact_start incl. no coords** | **exact_end incl. no coords** |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 95 | both | none | 508,856 | 498,507 | 9,838 | 1.93 | 97.61 | 97.48 | **95.62** | **95.50** |
+| 95 | both | mem | 497,208 | 488,472 | 8,453 | 1.70 | 97.82 | 97.70 | **96.10** | **95.99** |
+| 95 | both | kmer | 497,694 | 489,574 | 7,836 | 1.57 | 97.82 | 97.70 | **96.22** | **96.11** |
 | 95 | minimap | none | 508,856 | 498,324 | 10,041 | 1.97 | 97.40 | 97.35 | **95.39** | **95.33** |
 | 95 | gmap | none | 508,856 | 498,462 | 9,893 | 1.94 | 96.25 | 96.20 | **94.29** | **94.24** |
 | 98 | both | none | 576,269 | 562,894 | 12,959 | 2.25 | 97.74 | 97.60 | **95.47** | **95.33** |
@@ -198,8 +229,8 @@ Counted this way:
 - **gmap_geno is the best graph at every identity** (96.15 exact_start at 98%/`both`, against 95.47–95.65 for the others); the difference between graphs is almost all in the missing coordinates.
 - **95% > 98% > 100% within each graph**: 100% has the most placements with no coordinates.
 - **`both` > `minimap` > `gmap`** still holds.
-- **Presorting gains about 0.5 points** at 98% (gmap_geno 96.15 → 96.6) and at 95% (gmap_geno 96.34 → 96.85, `mem`), not 0.15–0.2. At 100% it loses a little (gmap_geno 95.73 → 95.67, mmap_pro 95.45 → 95.18), because more placements end without coordinates.
-- **Best overall so far:** gmap_geno, 95%, `both`, `mem` (96.85 exact_start over all evaluable placements).
+- **Presorting gains about 0.5 points** at 98% (gmap_geno 96.15 → 96.6) and at 95% (`mem`: gmap_geno 96.34 → 96.85, mmap_pro 95.62 → 96.10), not 0.15–0.2. At 100% it loses a little (gmap_geno 95.73 → 95.67, mmap_pro 95.45 → 95.18), because more placements end without coordinates.
+- **Best overall so far:** with 1 kb padding, gmap_geno, 95%, `both`, `kmer` (96.87 exact_start over all evaluable placements; `mem` 96.85). With 2 kb padding, gmap_geno, 98%, `both`, `mem` already reaches 97.68; the 95% run with 2 kb is still running.
 
 ([`scripts/count_no_coords.py`](scripts/count_no_coords.py), [`results/analyses/no_coords.tsv`](results/analyses/no_coords.tsv))
 
@@ -207,7 +238,7 @@ Counted this way:
 
 ![Accuracy and completeness of align2graph placements](results/figures/accuracy_completeness.png)
 
-One panel per graph. **x:** placements with graph coordinates, % of evaluable placements. **y:** exact start, % of placements with coordinates (the benchmark metric). **Dashed lines:** exact start over all evaluable placements (x × y), so points on the same line have the same overall result. Colour is the minimum identity, shape is `--add_ranges`, and hollow diamonds are `both` with k-mer presorting (labelled `mem`, `kmer`). gmap_geno 95% `kmer` and mmap_pro 95% `mem` / `kmer` are still running and not yet in the figure.
+One panel per graph. **x:** placements with graph coordinates, % of evaluable placements. **y:** exact start, % of placements with coordinates (the benchmark metric). **Dashed lines:** exact start over all evaluable placements (x × y), so points on the same line have the same overall result. Colour is the minimum identity, shape is `--add_ranges`, and hollow diamonds are `both` with k-mer presorting (labelled `mem`, `kmer`). All points use 1 kb padding; the 2 kb runs are not in the figure.
 
 ([`scripts/plot_accuracy_completeness.py`](scripts/plot_accuracy_completeness.py), from [`results/analyses/no_coords.tsv`](results/analyses/no_coords.tsv))
 
@@ -293,6 +324,9 @@ The landing genome is the genome where GMAP found the hit that align2graph repor
 | Dec 16 | 26 of 28 configurations done: all 95% runs, all 98%/`both` runs (4 graphs, plus presorting re-summarised) and `gmap_geno` 98% `gmap`/`minimap`. Last 2 (`mmap_pro` 98% `gmap`/`minimap`) running. Placements with no coordinates counted and classified; landing-genome metrics; new accuracy vs completeness figure. Presorting at 95% and 100% queued |
 | Dec 17 | Final grid complete (28 of 28). Presorting at 95% and 100% started (8 configurations, 3 at a time) |
 | Dec 19–21 | All 4 presorting runs at 100% and gmap_geno 95% `mem` done; no-coords table and figure updated. mmap_pro 95% `mem` / `kmer` and gmap_geno 95% `kmer` running |
+| Dec 21 | 2 kb padding pilot on 2,000 pangenes: about +1.0 (start) and +1.4 (end) points |
+| Dec 23 | Presorting at 95% and 100% complete (8 of 8). 2 kb padding runs started (98% and 100%, `mem`) |
+| Dec 25–27 | The 4 runs with 2 kb padding done. 95% `mem` with 2 kb started, 18 more 2 kb runs queued |
 
 ## Repository layout
 
@@ -317,10 +351,13 @@ scripts/
   landing_genome_metrics.py              genome where GMAP lands for each query (own, MorexV3, other, none)
   plot_accuracy_completeness.py          accuracy vs completeness figure (results/figures/)
   run_presort_95_100.sh                  presorting (mem, kmer) at 95% and 100%, run after the grid (Dec 17–)
+  run_pad2kb_pilot.sh, run_pad2kb_one.sh, run_pad2kb_rerun.sh, run_pad2kb_95.sh, run_pad2kb_BED.sh
+                                         2 kb padding: pilot, one configuration, and the drivers of each group of runs
   legacy/                                scripts and HOWTOs of the original benchmark
 results/
   final_grid/                            final_grid_summary.tsv, run lists, driver and health logs (grid and 95/100 presorting)
   presorting_98/                         98% none/mem/kmer runs: summary and driver logs
+  padding_2kb/                           2 kb padding: summary, no-coords table, logs and pilot
   analyses/                              identity on common pangenes, pangene accounting, no-hit list
   old_results/                           pre-fix benchmark table and frontier plot (kept for comparison)
 docs/                                    METHODS.md, DATA.md

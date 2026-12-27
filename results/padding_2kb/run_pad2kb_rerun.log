@@ -1,0 +1,24 @@
+# [2026-12-21 15:18:16] queued, waiting for run_presort_95_100.sh to end
+# start: mié 23 dic 2026 19:33:18 CET
+# host: esplandian  cores: 100  parallel runs: 3 x 14 jobs, batch size 50
+# align2graph_kmerprofile_pad2kb.py md5: 315c4a273c5f1a4aa6bec1a6b0c59c52
+# run_a2g_kmer_batched.py md5: bffe7469238a716f6e8a70dbb2f655c0
+# run_pad2kb_one.sh md5: 9a6f7fbb4a28358030851e3a3edba4b2
+# runs: 4
+# [2026-12-23 19:33:18] start gmap_geno 98 both mem pad2kb (a2g md5 315c4a27)
+# [2026-12-23 19:33:18] start mmap_pro 98 both mem pad2kb (a2g md5 315c4a27)
+# [2026-12-23 19:33:18] start gmap_geno 100 both mem pad2kb (a2g md5 315c4a27)
+# [2026-12-25 14:40:43] align2graph gmap_geno 100 both mem: # finished: 686 batches, 0 failed, 43.12h
+# [2026-12-25 14:42:25] RESULT gmap_geno 100 both mem n=599344 exact_start=99.10 exact_end=99.15 failed_batches=0
+# [2026-12-25 14:42:25] start mmap_pro 100 both mem pad2kb (a2g md5 315c4a27)
+# [2026-12-25 15:09:14] align2graph gmap_geno 98 both mem: # finished: 686 batches, 0 failed, 43.60h
+# [2026-12-25 15:10:52] RESULT gmap_geno 98 both mem n=557383 exact_start=98.95 exact_end=98.89 failed_batches=0
+# [2026-12-25 19:50:52] align2graph mmap_pro 98 both mem: # finished: 686 batches, 0 failed, 48.29h
+# [2026-12-25 19:52:12] RESULT mmap_pro 98 both mem n=553143 exact_start=98.98 exact_end=98.90 failed_batches=0
+# [2026-12-27 10:26:18] align2graph mmap_pro 100 both mem: # finished: 686 batches, 0 failed, 43.73h
+# [2026-12-27 10:27:40] RESULT mmap_pro 100 both mem n=596090 exact_start=99.11 exact_end=99.17 failed_batches=0
+# end: dom 27 dic 2026 10:27:40 CET
+gmap_geno	100	both	mem	599344	99.10	99.15	99.57	99.60	33026	1197	601	63.1	0	Pan20_gmap_genoali_esplandian
+gmap_geno	98	both	mem	557383	98.95	98.89	99.40	99.43	30284	4003	607	63.8	0	Pan20_gmap_genoali_esplandian
+mmap_pro	98	both	mem	553143	98.98	98.90	99.42	99.44	30280	4007	675	70.8	0	Pan20_proali_esplandian
+mmap_pro	100	both	mem	596090	99.11	99.17	99.58	99.61	33017	1206	610	64.1	0	Pan20_proali_esplandian

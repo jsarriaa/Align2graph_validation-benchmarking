@@ -1861,3 +1861,1056 @@
    Pan20_gmap_genoali_esplandian.95.both.kmer: 607/686 batches, failed 0, tracebacks 0
    Pan20_proali_esplandian.95.both.mem: 16/686 batches, failed 0, tracebacks 0
    Pan20_proali_esplandian.95.both.kmer: 1/686 batches, failed 0, tracebacks 0
+== 2026-12-21 09:02:07  load: 94.81 88.27 84.67  align2graph procs: 42  mem avail: 664 GB  /scratch free: 911G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 617/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.mem: 17/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 2/686 batches, failed 0, tracebacks 0
+== 2026-12-21 09:32:07  load: 73.88 73.65 76.00  align2graph procs: 42  mem avail: 767 GB  /scratch free: 907G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 631/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.mem: 18/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 2/686 batches, failed 0, tracebacks 0
+== 2026-12-21 10:02:08  load: 112.05 108.11 99.71  align2graph procs: 42  mem avail: 614 GB  /scratch free: 906G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 644/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.mem: 19/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 2/686 batches, failed 0, tracebacks 0
+== 2026-12-21 10:32:08  load: 107.63 106.16 105.50  align2graph procs: 42  mem avail: 627 GB  /scratch free: 901G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 658/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.mem: 19/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 2/686 batches, failed 0, tracebacks 0
+== 2026-12-21 11:02:08  load: 101.28 99.60 101.75  align2graph procs: 42  mem avail: 725 GB  /scratch free: 912G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 668/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.mem: 23/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 2/686 batches, failed 0, tracebacks 0
+== 2026-12-21 11:32:09  load: 92.34 92.81 93.54  align2graph procs: 33  mem avail: 605 GB  /scratch free: 906G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 681/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.mem: 25/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 3/686 batches, failed 0, tracebacks 0
+== 2026-12-21 12:02:09  load: 80.20 84.47 89.36  align2graph procs: 28  mem avail: 647 GB  /scratch free: 903G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 28/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 4/686 batches, failed 0, tracebacks 0
+== 2026-12-21 12:32:09  load: 54.19 57.19 66.20  align2graph procs: 28  mem avail: 719 GB  /scratch free: 897G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 29/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 6/686 batches, failed 0, tracebacks 0
+== 2026-12-21 13:02:10  load: 47.12 49.22 54.08  align2graph procs: 28  mem avail: 843 GB  /scratch free: 920G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 29/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 7/686 batches, failed 0, tracebacks 0
+== 2026-12-21 13:32:10  load: 69.55 63.77 56.46  align2graph procs: 28  mem avail: 612 GB  /scratch free: 920G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 31/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 12/686 batches, failed 0, tracebacks 0
+== 2026-12-21 14:02:10  load: 83.53 84.47 81.71  align2graph procs: 28  mem avail: 477 GB  /scratch free: 918G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 32/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 16/686 batches, failed 0, tracebacks 0
+== 2026-12-21 14:32:10  load: 74.77 76.12 78.10  align2graph procs: 28  mem avail: 595 GB  /scratch free: 917G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 35/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 16/686 batches, failed 0, tracebacks 0
+== 2026-12-21 15:02:11  load: 66.63 68.24 71.13  align2graph procs: 28  mem avail: 636 GB  /scratch free: 916G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 39/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 17/686 batches, failed 0, tracebacks 0
+== 2026-12-21 15:32:11  load: 58.45 59.63 62.83  align2graph procs: 28  mem avail: 667 GB  /scratch free: 913G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 41/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 18/686 batches, failed 0, tracebacks 0
+== 2026-12-21 16:02:11  load: 50.88 51.90 54.35  align2graph procs: 28  mem avail: 770 GB  /scratch free: 910G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 43/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 18/686 batches, failed 0, tracebacks 0
+== 2026-12-21 16:32:12  load: 49.31 49.62 50.26  align2graph procs: 28  mem avail: 797 GB  /scratch free: 908G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 44/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 19/686 batches, failed 0, tracebacks 0
+== 2026-12-21 17:02:12  load: 47.54 48.97 49.17  align2graph procs: 28  mem avail: 779 GB  /scratch free: 900G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 46/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 20/686 batches, failed 0, tracebacks 0
+== 2026-12-21 17:32:12  load: 46.10 44.10 44.30  align2graph procs: 28  mem avail: 833 GB  /scratch free: 901G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 46/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 22/686 batches, failed 0, tracebacks 0
+== 2026-12-21 18:02:12  load: 67.02 62.34 54.17  align2graph procs: 28  mem avail: 707 GB  /scratch free: 920G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 49/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 25/686 batches, failed 0, tracebacks 0
+== 2026-12-21 18:32:13  load: 82.24 70.51 64.34  align2graph procs: 28  mem avail: 441 GB  /scratch free: 909G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 54/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 28/686 batches, failed 0, tracebacks 0
+== 2026-12-21 19:02:13  load: 88.00 87.45 84.13  align2graph procs: 28  mem avail: 506 GB  /scratch free: 929G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 55/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 30/686 batches, failed 0, tracebacks 0
+== 2026-12-21 19:32:13  load: 79.72 79.70 81.33  align2graph procs: 28  mem avail: 575 GB  /scratch free: 928G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 59/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 31/686 batches, failed 0, tracebacks 0
+== 2026-12-21 20:02:14  load: 93.45 96.65 95.27  align2graph procs: 28  mem avail: 426 GB  /scratch free: 928G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 59/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 31/686 batches, failed 0, tracebacks 0
+== 2026-12-21 20:32:14  load: 79.29 82.75 86.79  align2graph procs: 28  mem avail: 569 GB  /scratch free: 926G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 59/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 32/686 batches, failed 0, tracebacks 0
+== 2026-12-21 21:02:14  load: 71.70 71.53 74.74  align2graph procs: 28  mem avail: 638 GB  /scratch free: 924G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 63/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 33/686 batches, failed 0, tracebacks 0
+== 2026-12-21 21:32:15  load: 63.03 64.36 66.81  align2graph procs: 28  mem avail: 681 GB  /scratch free: 922G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 66/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 38/686 batches, failed 0, tracebacks 0
+== 2026-12-21 22:02:15  load: 58.65 58.46 60.31  align2graph procs: 28  mem avail: 765 GB  /scratch free: 919G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 69/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 41/686 batches, failed 0, tracebacks 0
+== 2026-12-21 22:32:15  load: 47.42 49.01 51.90  align2graph procs: 28  mem avail: 814 GB  /scratch free: 914G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 72/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 43/686 batches, failed 0, tracebacks 0
+== 2026-12-21 23:02:15  load: 48.01 47.25 48.21  align2graph procs: 28  mem avail: 829 GB  /scratch free: 911G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 75/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 45/686 batches, failed 0, tracebacks 0
+== 2026-12-21 23:32:16  load: 44.54 44.28 45.03  align2graph procs: 28  mem avail: 876 GB  /scratch free: 907G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 76/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 46/686 batches, failed 0, tracebacks 0
+== 2026-12-22 00:02:16  load: 43.45 46.95 45.90  align2graph procs: 28  mem avail: 885 GB  /scratch free: 918G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 79/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 46/686 batches, failed 0, tracebacks 0
+== 2026-12-22 00:32:16  load: 47.03 45.87 45.36  align2graph procs: 28  mem avail: 838 GB  /scratch free: 918G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 82/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 47/686 batches, failed 0, tracebacks 0
+== 2026-12-22 01:02:16  load: 57.62 58.59 56.50  align2graph procs: 28  mem avail: 759 GB  /scratch free: 937G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 85/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 51/686 batches, failed 0, tracebacks 0
+== 2026-12-22 01:32:17  load: 99.86 86.79 73.90  align2graph procs: 28  mem avail: 436 GB  /scratch free: 937G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 88/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 54/686 batches, failed 0, tracebacks 0
+== 2026-12-22 02:02:17  load: 87.00 89.10 88.38  align2graph procs: 28  mem avail: 490 GB  /scratch free: 937G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 90/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 56/686 batches, failed 0, tracebacks 0
+== 2026-12-22 02:32:17  load: 85.31 85.33 86.62  align2graph procs: 28  mem avail: 488 GB  /scratch free: 936G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 92/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 58/686 batches, failed 0, tracebacks 0
+== 2026-12-22 03:02:18  load: 75.83 75.44 78.31  align2graph procs: 28  mem avail: 617 GB  /scratch free: 933G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 94/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 59/686 batches, failed 0, tracebacks 0
+== 2026-12-22 03:32:18  load: 66.70 67.55 70.04  align2graph procs: 28  mem avail: 685 GB  /scratch free: 930G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 97/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 59/686 batches, failed 0, tracebacks 0
+== 2026-12-22 04:02:18  load: 54.27 56.92 60.60  align2graph procs: 28  mem avail: 767 GB  /scratch free: 926G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 100/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 61/686 batches, failed 0, tracebacks 0
+== 2026-12-22 04:32:18  load: 48.39 49.07 51.61  align2graph procs: 28  mem avail: 799 GB  /scratch free: 921G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 103/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 64/686 batches, failed 0, tracebacks 0
+== 2026-12-22 05:02:19  load: 44.73 47.91 48.53  align2graph procs: 28  mem avail: 849 GB  /scratch free: 925G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 108/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 68/686 batches, failed 0, tracebacks 0
+== 2026-12-22 05:32:19  load: 45.93 46.42 47.05  align2graph procs: 28  mem avail: 855 GB  /scratch free: 932G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 114/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 72/686 batches, failed 0, tracebacks 0
+== 2026-12-22 06:02:19  load: 57.58 57.63 56.91  align2graph procs: 28  mem avail: 772 GB  /scratch free: 945G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 117/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 74/686 batches, failed 0, tracebacks 0
+== 2026-12-22 06:32:19  load: 72.40 73.15 72.24  align2graph procs: 28  mem avail: 614 GB  /scratch free: 945G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 122/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 75/686 batches, failed 0, tracebacks 0
+== 2026-12-22 07:02:20  load: 62.29 64.50 68.11  align2graph procs: 28  mem avail: 714 GB  /scratch free: 943G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 124/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 78/686 batches, failed 0, tracebacks 0
+== 2026-12-22 07:32:20  load: 55.06 54.82 57.79  align2graph procs: 28  mem avail: 791 GB  /scratch free: 938G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 130/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 80/686 batches, failed 0, tracebacks 0
+== 2026-12-22 08:02:20  load: 45.44 47.21 49.92  align2graph procs: 28  mem avail: 846 GB  /scratch free: 935G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 136/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 83/686 batches, failed 0, tracebacks 0
+== 2026-12-22 08:32:21  load: 41.85 43.38 44.81  align2graph procs: 28  mem avail: 890 GB  /scratch free: 931G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 138/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 87/686 batches, failed 0, tracebacks 0
+== 2026-12-22 09:02:21  load: 41.04 42.86 43.22  align2graph procs: 28  mem avail: 893 GB  /scratch free: 930G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 145/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 90/686 batches, failed 0, tracebacks 0
+== 2026-12-22 09:32:21  load: 42.74 42.63 43.33  align2graph procs: 28  mem avail: 913 GB  /scratch free: 941G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 149/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 93/686 batches, failed 0, tracebacks 0
+== 2026-12-22 10:02:21  load: 41.89 41.58 41.73  align2graph procs: 28  mem avail: 922 GB  /scratch free: 951G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 156/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 95/686 batches, failed 0, tracebacks 0
+== 2026-12-22 10:32:22  load: 63.90 65.15 57.36  align2graph procs: 28  mem avail: 714 GB  /scratch free: 918G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 162/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 99/686 batches, failed 0, tracebacks 0
+== 2026-12-22 11:02:22  load: 59.51 59.85 59.91  align2graph procs: 28  mem avail: 720 GB  /scratch free: 852G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 167/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 104/686 batches, failed 0, tracebacks 0
+== 2026-12-22 11:32:22  load: 44.43 42.91 45.15  align2graph procs: 28  mem avail: 889 GB  /scratch free: 845G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 175/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 107/686 batches, failed 0, tracebacks 0
+== 2026-12-22 12:02:22  load: 45.16 44.69 44.01  align2graph procs: 28  mem avail: 888 GB  /scratch free: 1,1T
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 183/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 112/686 batches, failed 0, tracebacks 0
+== 2026-12-22 12:32:23  load: 54.07 45.52 43.94  align2graph procs: 28  mem avail: 756 GB  /scratch free: 1,1T
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 192/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 117/686 batches, failed 0, tracebacks 0
+== 2026-12-22 13:02:23  load: 64.65 61.24 57.35  align2graph procs: 28  mem avail: 834 GB  /scratch free: 964G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 198/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 121/686 batches, failed 0, tracebacks 0
+== 2026-12-22 13:32:23  load: 61.60 65.75 64.39  align2graph procs: 28  mem avail: 837 GB  /scratch free: 876G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 206/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 123/686 batches, failed 0, tracebacks 0
+== 2026-12-22 14:02:23  load: 59.23 60.35 61.88  align2graph procs: 28  mem avail: 818 GB  /scratch free: 791G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 214/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 128/686 batches, failed 0, tracebacks 0
+== 2026-12-22 14:32:24  load: 61.62 60.23 59.93  align2graph procs: 28  mem avail: 734 GB  /scratch free: 704G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 221/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 134/686 batches, failed 0, tracebacks 0
+== 2026-12-22 15:02:24  load: 41.82 43.09 46.19  align2graph procs: 28  mem avail: 916 GB  /scratch free: 658G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 229/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 137/686 batches, failed 0, tracebacks 0
+== 2026-12-22 15:32:24  load: 41.57 41.30 42.39  align2graph procs: 28  mem avail: 912 GB  /scratch free: 645G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 236/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 141/686 batches, failed 0, tracebacks 0
+== 2026-12-22 16:02:25  load: 42.62 42.01 42.02  align2graph procs: 28  mem avail: 920 GB  /scratch free: 633G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 248/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 147/686 batches, failed 0, tracebacks 0
+== 2026-12-22 16:32:25  load: 42.06 42.56 42.60  align2graph procs: 28  mem avail: 913 GB  /scratch free: 620G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 259/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 153/686 batches, failed 0, tracebacks 0
+== 2026-12-22 17:02:25  load: 43.02 42.48 42.30  align2graph procs: 28  mem avail: 921 GB  /scratch free: 608G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 270/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 156/686 batches, failed 0, tracebacks 0
+== 2026-12-22 17:32:25  load: 42.82 42.79 42.87  align2graph procs: 28  mem avail: 917 GB  /scratch free: 595G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 279/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 164/686 batches, failed 0, tracebacks 0
+== 2026-12-22 18:02:25  load: 41.29 42.08 42.64  align2graph procs: 28  mem avail: 913 GB  /scratch free: 583G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 291/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 169/686 batches, failed 0, tracebacks 0
+== 2026-12-22 18:32:26  load: 40.78 42.20 42.67  align2graph procs: 28  mem avail: 916 GB  /scratch free: 627G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 303/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 177/686 batches, failed 0, tracebacks 0
+== 2026-12-22 19:02:26  load: 63.98 54.75 47.51  align2graph procs: 28  mem avail: 908 GB  /scratch free: 625G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 314/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 184/686 batches, failed 0, tracebacks 0
+== 2026-12-22 19:32:26  load: 75.57 54.02 47.91  align2graph procs: 28  mem avail: 796 GB  /scratch free: 924G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 325/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 192/686 batches, failed 0, tracebacks 0
+== 2026-12-22 20:02:26  load: 90.82 84.04 73.61  align2graph procs: 28  mem avail: 730 GB  /scratch free: 924G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 335/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 199/686 batches, failed 0, tracebacks 0
+== 2026-12-22 20:32:27  load: 48.32 63.98 71.68  align2graph procs: 28  mem avail: 792 GB  /scratch free: 922G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 347/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 208/686 batches, failed 0, tracebacks 0
+== 2026-12-22 21:02:27  load: 81.01 69.22 70.92  align2graph procs: 28  mem avail: 737 GB  /scratch free: 920G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 357/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 216/686 batches, failed 0, tracebacks 0
+== 2026-12-22 21:32:27  load: 78.83 81.18 76.34  align2graph procs: 28  mem avail: 744 GB  /scratch free: 918G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 369/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 223/686 batches, failed 0, tracebacks 0
+== 2026-12-22 22:02:27  load: 62.61 62.10 69.21  align2graph procs: 28  mem avail: 773 GB  /scratch free: 916G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 381/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 230/686 batches, failed 0, tracebacks 0
+== 2026-12-22 22:32:28  load: 76.39 76.12 71.98  align2graph procs: 28  mem avail: 792 GB  /scratch free: 915G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 395/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 238/686 batches, failed 0, tracebacks 0
+== 2026-12-22 23:02:28  load: 85.59 77.22 72.60  align2graph procs: 28  mem avail: 794 GB  /scratch free: 915G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 408/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 249/686 batches, failed 0, tracebacks 0
+== 2026-12-22 23:32:28  load: 85.09 77.52 76.21  align2graph procs: 28  mem avail: 790 GB  /scratch free: 907G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 415/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 259/686 batches, failed 0, tracebacks 0
+== 2026-12-23 00:02:28  load: 75.21 71.86 74.29  align2graph procs: 28  mem avail: 670 GB  /scratch free: 906G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 429/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 267/686 batches, failed 0, tracebacks 0
+== 2026-12-23 00:32:29  load: 98.60 87.78 84.78  align2graph procs: 28  mem avail: 658 GB  /scratch free: 906G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 440/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 275/686 batches, failed 0, tracebacks 0
+== 2026-12-23 01:02:29  load: 96.84 87.00 86.19  align2graph procs: 28  mem avail: 644 GB  /scratch free: 903G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 450/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 282/686 batches, failed 0, tracebacks 0
+== 2026-12-23 01:32:29  load: 100.57 95.43 90.38  align2graph procs: 28  mem avail: 656 GB  /scratch free: 899G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 460/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 290/686 batches, failed 0, tracebacks 0
+== 2026-12-23 02:02:30  load: 98.12 94.18 90.71  align2graph procs: 28  mem avail: 663 GB  /scratch free: 897G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 470/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 300/686 batches, failed 0, tracebacks 0
+== 2026-12-23 02:32:30  load: 72.83 88.88 89.93  align2graph procs: 28  mem avail: 682 GB  /scratch free: 895G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 480/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 305/686 batches, failed 0, tracebacks 0
+== 2026-12-23 03:02:30  load: 58.56 76.11 82.19  align2graph procs: 28  mem avail: 767 GB  /scratch free: 894G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 494/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 315/686 batches, failed 0, tracebacks 0
+== 2026-12-23 03:32:31  load: 94.01 82.72 84.07  align2graph procs: 28  mem avail: 691 GB  /scratch free: 893G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 506/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 322/686 batches, failed 0, tracebacks 0
+== 2026-12-23 04:02:31  load: 89.74 85.61 83.70  align2graph procs: 28  mem avail: 653 GB  /scratch free: 889G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 516/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 334/686 batches, failed 0, tracebacks 0
+== 2026-12-23 04:32:31  load: 80.79 74.60 78.84  align2graph procs: 28  mem avail: 772 GB  /scratch free: 896G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 529/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 341/686 batches, failed 0, tracebacks 0
+== 2026-12-23 05:02:31  load: 92.69 86.63 81.58  align2graph procs: 28  mem avail: 651 GB  /scratch free: 884G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 540/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 349/686 batches, failed 0, tracebacks 0
+== 2026-12-23 05:32:32  load: 67.03 83.33 84.75  align2graph procs: 28  mem avail: 774 GB  /scratch free: 903G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 552/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 361/686 batches, failed 0, tracebacks 0
+== 2026-12-23 06:02:32  load: 88.08 81.05 83.52  align2graph procs: 28  mem avail: 661 GB  /scratch free: 901G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 565/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 368/686 batches, failed 0, tracebacks 0
+== 2026-12-23 06:32:32  load: 79.79 78.40 84.19  align2graph procs: 28  mem avail: 671 GB  /scratch free: 899G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 577/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 379/686 batches, failed 0, tracebacks 0
+== 2026-12-23 07:02:33  load: 81.38 78.03 83.05  align2graph procs: 28  mem avail: 677 GB  /scratch free: 895G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 589/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 387/686 batches, failed 0, tracebacks 0
+== 2026-12-23 07:32:33  load: 81.08 72.27 79.55  align2graph procs: 28  mem avail: 703 GB  /scratch free: 891G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 602/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 395/686 batches, failed 0, tracebacks 0
+== 2026-12-23 08:02:33  load: 91.71 85.90 84.28  align2graph procs: 28  mem avail: 655 GB  /scratch free: 889G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 615/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 408/686 batches, failed 0, tracebacks 0
+== 2026-12-23 08:32:33  load: 86.91 85.39 84.39  align2graph procs: 28  mem avail: 737 GB  /scratch free: 896G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 628/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 415/686 batches, failed 0, tracebacks 0
+== 2026-12-23 09:02:34  load: 56.13 75.99 81.85  align2graph procs: 28  mem avail: 746 GB  /scratch free: 894G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 643/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 427/686 batches, failed 0, tracebacks 0
+== 2026-12-23 09:32:34  load: 83.84 77.99 80.56  align2graph procs: 28  mem avail: 656 GB  /scratch free: 892G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 656/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 437/686 batches, failed 0, tracebacks 0
+== 2026-12-23 10:02:34  load: 91.17 84.68 84.55  align2graph procs: 28  mem avail: 713 GB  /scratch free: 899G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 669/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 447/686 batches, failed 0, tracebacks 0
+== 2026-12-23 10:32:35  load: 81.22 77.85 78.72  align2graph procs: 18  mem avail: 680 GB  /scratch free: 895G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 682/686 batches, failed 0, tracebacks 0
+   Pan20_proali_esplandian.95.both.kmer: 457/686 batches, failed 0, tracebacks 0
+== 2026-12-23 11:02:35  load: 35.75 55.80 66.12  align2graph procs: 14  mem avail: 795 GB  /scratch free: 891G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.kmer: 466/686 batches, failed 0, tracebacks 0
+== 2026-12-23 11:32:35  load: 68.73 64.28 62.89  align2graph procs: 14  mem avail: 723 GB  /scratch free: 889G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.kmer: 480/686 batches, failed 0, tracebacks 0
+== 2026-12-23 12:02:35  load: 59.40 53.60 56.78  align2graph procs: 14  mem avail: 783 GB  /scratch free: 892G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.kmer: 494/686 batches, failed 0, tracebacks 0
+== 2026-12-23 12:32:36  load: 41.82 52.49 55.29  align2graph procs: 14  mem avail: 674 GB  /scratch free: 891G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.kmer: 506/686 batches, failed 0, tracebacks 0
+== 2026-12-23 13:02:36  load: 68.81 64.05 61.75  align2graph procs: 14  mem avail: 732 GB  /scratch free: 899G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.kmer: 518/686 batches, failed 0, tracebacks 0
+== 2026-12-23 13:32:36  load: 45.44 63.60 65.31  align2graph procs: 14  mem avail: 734 GB  /scratch free: 896G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.kmer: 530/686 batches, failed 0, tracebacks 0
+== 2026-12-23 14:02:36  load: 79.30 70.50 68.16  align2graph procs: 14  mem avail: 729 GB  /scratch free: 893G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.kmer: 538/686 batches, failed 0, tracebacks 0
+== 2026-12-23 14:32:37  load: 74.12 72.98 69.07  align2graph procs: 14  mem avail: 784 GB  /scratch free: 875G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.kmer: 551/686 batches, failed 0, tracebacks 0
+== 2026-12-23 15:02:37  load: 68.81 69.95 70.78  align2graph procs: 14  mem avail: 817 GB  /scratch free: 871G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.kmer: 563/686 batches, failed 0, tracebacks 0
+== 2026-12-23 15:32:37  load: 63.47 64.85 66.51  align2graph procs: 14  mem avail: 871 GB  /scratch free: 868G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.kmer: 576/686 batches, failed 0, tracebacks 0
+== 2026-12-23 16:02:37  load: 73.12 68.91 66.51  align2graph procs: 14  mem avail: 904 GB  /scratch free: 883G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.kmer: 590/686 batches, failed 0, tracebacks 0
+== 2026-12-23 16:32:38  load: 62.96 63.50 64.65  align2graph procs: 14  mem avail: 909 GB  /scratch free: 883G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.kmer: 603/686 batches, failed 0, tracebacks 0
+== 2026-12-23 17:02:38  load: 76.08 74.65 71.21  align2graph procs: 14  mem avail: 782 GB  /scratch free: 883G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.kmer: 616/686 batches, failed 0, tracebacks 0
+== 2026-12-23 17:32:38  load: 32.52 48.19 62.62  align2graph procs: 14  mem avail: 805 GB  /scratch free: 867G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.kmer: 630/686 batches, failed 0, tracebacks 0
+== 2026-12-23 18:02:38  load: 34.83 34.91 38.73  align2graph procs: 14  mem avail: 810 GB  /scratch free: 863G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.kmer: 646/686 batches, failed 0, tracebacks 0
+== 2026-12-23 18:32:39  load: 33.62 33.74 34.49  align2graph procs: 14  mem avail: 808 GB  /scratch free: 860G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.kmer: 661/686 batches, failed 0, tracebacks 0
+== 2026-12-23 19:02:39  load: 29.20 31.54 32.97  align2graph procs: 9  mem avail: 816 GB  /scratch free: 856G
+   Pan20_gmap_genoali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.100.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_gmap_genoali_esplandian.95.both.kmer: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.mem: 686/686 batches, failed 0, tracebacks 0, FINISHED
+   Pan20_proali_esplandian.95.both.kmer: 677/686 batches, failed 0, tracebacks 0

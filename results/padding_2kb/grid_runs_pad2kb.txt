@@ -1,0 +1,4 @@
+/scratch/PHG_barleymap/Pan20_gmap_genoali_esplandian.yaml 98 both mem
+/scratch/PHG_barleymap/Pan20_proali_esplandian.yaml 98 both mem
+/scratch/PHG_barleymap/Pan20_gmap_genoali_esplandian.yaml 100 both mem
+/scratch/PHG_barleymap/Pan20_proali_esplandian.yaml 100 both mem

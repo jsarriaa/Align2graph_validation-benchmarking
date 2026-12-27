@@ -58,15 +58,15 @@ for ax, graph in zip(axes.flat, GRAPHS):
         ax.scatter(x, y, s=70, marker=MARK[r['add_ranges']], zorder=3,
                    facecolor='white' if presort else c, edgecolor=c if presort else 'white',
                    linewidth=1.6 if presort else 1.5)
-    # one label per presorting pair (mem and kmer nearly overlap), centred above the pair
+    # one label per presorting pair (mem and kmer nearly overlap), centred above the pair (95%: below)
     for ident in ('95', '98', '100'):
         ps = [r for r in rows if r['graph'] == graph and r['minident'] == ident and r['presorting'] != 'none']
         if ps:
             px = sum(xy(r)[0] for r in ps) / len(ps)
             py = max(xy(r)[1] for r in ps)
             ax.annotate(', '.join(r['presorting'] for r in sorted(ps, key=lambda r: r['presorting'], reverse=True)),
-                        (px, py), xytext=(0, 8), textcoords='offset points', fontsize=7, color=TEXT2,
-                        ha='center', va='bottom')
+                        (px, py), xytext=(0, -9 if ident == '95' else 8), textcoords='offset points',
+                        fontsize=7, color=TEXT2, ha='center', va='top' if ident == '95' else 'bottom')
     # direct identity labels next to the 'both / none' point of each identity
     for r in rows:
         if r['graph'] == graph and r['add_ranges'] == 'both' and r['presorting'] == 'none':

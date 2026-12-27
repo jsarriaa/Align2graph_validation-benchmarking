@@ -136,6 +136,7 @@ All md5s refer to `align2graph/align2graph_kmerprofile.py`.
 | `5d18eedd943506bf15c3216a74d4e55e` | 98% presorting runs (none / mem / kmer), until 2026-12-05 17:52 |
 | `efea8788e0cd9616c365a6483d01d7fa` | Same runs after 2026-12-05 17:52. Comment-only change; see `results/final_grid/NOTE_md5_change.txt` |
 | `70830f82d14b3d1a8e08704fad056520` | Final grid (2026-12-09 onwards). Adds the empty-range fix; this is the version in the repo |
+| `315c4a273c5f1a4aa6bec1a6b0c59c52` | 2 kb padding runs (2026-12-21 onwards). Same as `70830f82…` except `MIN_PADDING_DEFAULT = 2000`; not in the repo as a separate file |
 
 The final grid's other scripts: `run_a2g_kmer_batched.py` md5 `bffe7469238a716f6e8a70dbb2f655c0` and `run_final_one.sh` md5 `0e80cce8126def4a2428aefad3ff640a`.
 
