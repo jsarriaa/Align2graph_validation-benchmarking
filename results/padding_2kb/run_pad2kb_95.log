@@ -1,0 +1,9 @@
+# start: dom 27 dic 2026 11:20:43 CET  host: esplandian  2 runs x 21 jobs, batch size 50
+# md5: pilot_pad2kb/a2g/align2graph_kmerprofile_pad2kb.py=315c4a273c5f1a4aa6bec1a6b0c59c52 run_a2g_kmer_batched.py=bffe7469238a716f6e8a70dbb2f655c0 run_pad2kb_one.sh=9a6f7fbb4a28358030851e3a3edba4b2
+# [2026-12-27 11:20:43] start gmap_geno 95 both mem pad2kb (a2g md5 315c4a27)
+# [2026-12-27 11:20:43] start mmap_pro 95 both mem pad2kb (a2g md5 315c4a27)
+# [2026-12-29 06:31:27] align2graph gmap_geno 95 both mem: # finished: 686 batches, 0 failed, 43.18h
+# [2026-12-29 06:33:17] RESULT gmap_geno 95 both mem n=492476 exact_start=98.94 exact_end=98.86 failed_batches=0
+# [2026-12-29 09:57:35] align2graph mmap_pro 95 both mem: # finished: 686 batches, 0 failed, 46.61h
+# [2026-12-29 09:59:18] RESULT mmap_pro 95 both mem n=488496 exact_start=98.97 exact_end=98.89 failed_batches=0
+# end: mar 29 dic 2026 09:59:18 CET

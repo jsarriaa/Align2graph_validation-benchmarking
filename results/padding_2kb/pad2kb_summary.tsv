@@ -2,3 +2,5 @@ gmap_geno	100	both	mem	599344	99.10	99.15	99.57	99.60	33026	1197	601	63.1	0	Pan2
 gmap_geno	98	both	mem	557383	98.95	98.89	99.40	99.43	30284	4003	607	63.8	0	Pan20_gmap_genoali_esplandian
 mmap_pro	98	both	mem	553143	98.98	98.90	99.42	99.44	30280	4007	675	70.8	0	Pan20_proali_esplandian
 mmap_pro	100	both	mem	596090	99.11	99.17	99.58	99.61	33017	1206	610	64.1	0	Pan20_proali_esplandian
+gmap_geno	95	both	mem	492476	98.94	98.86	99.35	99.35	26547	7744	899	94.5	0	Pan20_gmap_genoali_esplandian
+mmap_pro	95	both	mem	488496	98.97	98.89	99.37	99.37	26542	7749	972	102.2	0	Pan20_proali_esplandian
