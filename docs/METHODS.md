@@ -106,7 +106,7 @@ Very repetitive queries produced too many ranges for one `agc getctg` command li
   - In both modes, k-mers with more than 500 hits are ignored as repetitive.
 - **Result:** see the [presorting table](../README.md#k-mer-presorting-98-both) in the README.
   - On the same pangenes, presorting adds only about 0.03–0.05 points of exact matches over the fixed `none` baseline.
-  - It costs 5–20% more CPU.
+  - It costs 5–20% more batch hours (sum of batch durations, not CPU time).
   - It adds about 600 multimap pangenes: a query now often finds its best hit in its own genome, where paralogues also pass the threshold.
   - So the final grid runs without presorting. The 98%/`both` presorting runs are kept in the figure for comparison.
 

@@ -1,0 +1,27 @@
+# [2026-12-27 11:24:21] queue: 18 runs
+# [2026-12-27 15:56:36] start gmap_geno 98 both none pad2kb (a2g md5 315c4a27)
+# [2026-12-27 15:56:56] start mmap_pro 98 both none pad2kb (a2g md5 315c4a27)
+# [2026-12-29 06:34:00] start gmap_geno 100 both none pad2kb (a2g md5 315c4a27)
+# [2026-12-29 10:00:32] start mmap_pro 100 both none pad2kb (a2g md5 315c4a27)
+# [2026-12-29 10:00:53] start gmap_geno 95 both none pad2kb (a2g md5 315c4a27)
+# [2026-12-29 14:07:41] align2graph gmap_geno 98 both none: # finished: 686 batches, 0 failed, 46.18h
+# [2026-12-29 14:09:52] RESULT gmap_geno 98 both none n=566602 exact_start=98.82 exact_end=98.73 failed_batches=0
+# [2026-12-29 14:11:28] start mmap_pro 95 both none pad2kb (a2g md5 315c4a27)
+# [2026-12-29 15:05:50] align2graph mmap_pro 98 both none: # finished: 686 batches, 0 failed, 47.15h
+# [2026-12-29 15:08:10] RESULT mmap_pro 98 both none n=562946 exact_start=98.83 exact_end=98.73 failed_batches=0
+# [2026-12-29 15:09:52] start gmap_geno 98 both kmer pad2kb (a2g md5 315c4a27)
+# [2026-12-31 05:02:46] align2graph gmap_geno 100 both none: # finished: 686 batches, 0 failed, 46.48h
+# [2026-12-31 05:06:19] RESULT gmap_geno 100 both none n=603117 exact_start=99.09 exact_end=99.14 failed_batches=0
+# [2026-12-31 05:06:45] start mmap_pro 98 both kmer pad2kb (a2g md5 315c4a27)
+# [2026-12-31 11:40:17] align2graph gmap_geno 95 both none: # finished: 686 batches, 0 failed, 49.66h
+# [2026-12-31 11:41:02] align2graph mmap_pro 100 both none: # finished: 686 batches, 0 failed, 49.67h
+# [2026-12-31 11:44:46] RESULT mmap_pro 100 both none n=601234 exact_start=99.10 exact_end=99.16 failed_batches=0
+# [2026-12-31 11:44:46] RESULT gmap_geno 95 both none n=502178 exact_start=98.74 exact_end=98.67 failed_batches=0
+# [2026-12-31 11:45:34] start gmap_geno 100 both kmer pad2kb (a2g md5 315c4a27)
+# [2026-12-31 11:45:54] start mmap_pro 100 both kmer pad2kb (a2g md5 315c4a27)
+# [2026-12-31 14:04:51] align2graph gmap_geno 98 both kmer: # finished: 686 batches, 0 failed, 46.92h
+# [2026-12-31 14:07:04] RESULT gmap_geno 98 both kmer n=557567 exact_start=98.96 exact_end=98.90 failed_batches=0
+# [2026-12-31 14:08:24] start gmap_geno 95 both kmer pad2kb (a2g md5 315c4a27)
+# [2026-12-31 17:06:16] align2graph mmap_pro 95 both none: # finished: 686 batches, 0 failed, 50.91h
+# [2026-12-31 17:08:34] RESULT mmap_pro 95 both none n=498540 exact_start=98.77 exact_end=98.69 failed_batches=0
+# [2026-12-31 17:08:56] start mmap_pro 95 both kmer pad2kb (a2g md5 315c4a27)

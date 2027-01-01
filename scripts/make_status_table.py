@@ -46,7 +46,7 @@ def main():
         if len(parts) == 4:
             progress[(LABEL.get(parts[0], parts[0]), parts[1], parts[2], parts[3])] = rest.split(',')[0]
 
-    print('| # | graph | minident | add_ranges | presorting | status | n | exact_start | exact_end | start ≤1 kb | end ≤1 kb | multimap files | CPU h |')
+    print('| # | graph | minident | add_ranges | presorting | status | n | exact_start | exact_end | start ≤1 kb | end ≤1 kb | multimap files | batch hours |')
     print('|---|---|---|---|---|---|---|---|---|---|---|---|---|')
     with open(a.runs) as fh:
         for i, line in enumerate(l for l in fh if l.strip()):
